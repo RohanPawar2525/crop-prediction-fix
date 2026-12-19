@@ -1,4 +1,9 @@
-streamlit>=1.30
-numpy
+
+streamlit
 pandas
-matplotlib
+numpy
+scikit-learn
+altair
+requests
+xlrd
+openpyxl
