@@ -1,0 +1,5757 @@
+ <table border="2px" id="apyreport" class="table table-hover table-bordered text-center">
+        <thead>
+          <tr>
+            <!-- th rowspan="2">S.No.</th -->
+
+            <th rowspan="2">State/Crop/District</th>
+            <th rowspan="2">Season</th>
+                  				<th colspan="3">1997 - 1998</th><th colspan="3">1998 - 1999</th><th colspan="3">1999 - 2000</th><th colspan="3">2000 - 2001</th><th colspan="3">2001 - 2002</th><th colspan="3">2002 - 2003</th><th colspan="3">2003 - 2004</th><th colspan="3">2004 - 2005</th><th colspan="3">2005 - 2006</th><th colspan="3">2006 - 2007</th><th colspan="3">2007 - 2008</th><th colspan="3">2008 - 2009</th><th colspan="3">2009 - 2010</th><th colspan="3">2010 - 2011</th><th colspan="3">2011 - 2012</th><th colspan="3">2012 - 2013</th><th colspan="3">2013 - 2014</th><th colspan="3">2014 - 2015</th><th colspan="3">2015 - 2016</th><th colspan="3">2016 - 2017</th><th colspan="3">2017 - 2018</th><th colspan="3">2018 - 2019</th><th colspan="3">2019 - 2020</th><th colspan="3">2020 - 2021</th><th colspan="3">2021 - 2022</th><th colspan="3">2022 - 2023</th>      			
+          </tr>
+          <tr>
+    			    				<th count="1">Area <br>(Hectare)</th><th count="1">Production <br> (Tonnes)</th><th count="1">Yield <br> (Ton./Ha.)</th><th count="2">Area <br>(Hectare)</th><th count="2">Production <br> (Tonnes)</th><th count="2">Yield <br> (Ton./Ha.)</th><th count="3">Area <br>(Hectare)</th><th count="3">Production <br> (Tonnes)</th><th count="3">Yield <br> (Ton./Ha.)</th><th count="4">Area <br>(Hectare)</th><th count="4">Production <br> (Tonnes)</th><th count="4">Yield <br> (Ton./Ha.)</th><th count="5">Area <br>(Hectare)</th><th count="5">Production <br> (Tonnes)</th><th count="5">Yield <br> (Ton./Ha.)</th><th count="6">Area <br>(Hectare)</th><th count="6">Production <br> (Tonnes)</th><th count="6">Yield <br> (Ton./Ha.)</th><th count="7">Area <br>(Hectare)</th><th count="7">Production <br> (Tonnes)</th><th count="7">Yield <br> (Ton./Ha.)</th><th count="8">Area <br>(Hectare)</th><th count="8">Production <br> (Tonnes)</th><th count="8">Yield <br> (Ton./Ha.)</th><th count="9">Area <br>(Hectare)</th><th count="9">Production <br> (Tonnes)</th><th count="9">Yield <br> (Ton./Ha.)</th><th count="10">Area <br>(Hectare)</th><th count="10">Production <br> (Tonnes)</th><th count="10">Yield <br> (Ton./Ha.)</th><th count="11">Area <br>(Hectare)</th><th count="11">Production <br> (Tonnes)</th><th count="11">Yield <br> (Ton./Ha.)</th><th count="12">Area <br>(Hectare)</th><th count="12">Production <br> (Tonnes)</th><th count="12">Yield <br> (Ton./Ha.)</th><th count="13">Area <br>(Hectare)</th><th count="13">Production <br> (Tonnes)</th><th count="13">Yield <br> (Ton./Ha.)</th><th count="14">Area <br>(Hectare)</th><th count="14">Production <br> (Tonnes)</th><th count="14">Yield <br> (Ton./Ha.)</th><th count="15">Area <br>(Hectare)</th><th count="15">Production <br> (Tonnes)</th><th count="15">Yield <br> (Ton./Ha.)</th><th count="16">Area <br>(Hectare)</th><th count="16">Production <br> (Tonnes)</th><th count="16">Yield <br> (Ton./Ha.)</th><th count="17">Area <br>(Hectare)</th><th count="17">Production <br> (Tonnes)</th><th count="17">Yield <br> (Ton./Ha.)</th><th count="18">Area <br>(Hectare)</th><th count="18">Production <br> (Tonnes)</th><th count="18">Yield <br> (Ton./Ha.)</th><th count="19">Area <br>(Hectare)</th><th count="19">Production <br> (Tonnes)</th><th count="19">Yield <br> (Ton./Ha.)</th><th count="20">Area <br>(Hectare)</th><th count="20">Production <br> (Tonnes)</th><th count="20">Yield <br> (Ton./Ha.)</th><th count="21">Area <br>(Hectare)</th><th count="21">Production <br> (Tonnes)</th><th count="21">Yield <br> (Ton./Ha.)</th><th count="22">Area <br>(Hectare)</th><th count="22">Production <br> (Tonnes)</th><th count="22">Yield <br> (Ton./Ha.)</th><th count="23">Area <br>(Hectare)</th><th count="23">Production <br> (Tonnes)</th><th count="23">Yield <br> (Ton./Ha.)</th><th count="24">Area <br>(Hectare)</th><th count="24">Production <br> (Tonnes)</th><th count="24">Yield <br> (Ton./Ha.)</th><th count="25">Area <br>(Hectare)</th><th count="25">Production <br> (Tonnes)</th><th count="25">Yield <br> (Ton./Ha.)</th><th count="26">Area <br>(Hectare)</th><th count="26">Production <br> (Tonnes)</th><th count="26">Yield <br> (Ton./Ha.)</th>    			    			</tr>
+        </thead>
+        <tbody>
+                  <tr>
+
+        <th>Maharashtra</th>
+        <td></td>
+                <td></td>
+        <td></td>
+        <td></td>
+              <td></td>
+        <td></td>
+        <td></td>
+              <td></td>
+        <td></td>
+        <td></td>
+              <td></td>
+        <td></td>
+        <td></td>
+              <td></td>
+        <td></td>
+        <td></td>
+              <td></td>
+        <td></td>
+        <td></td>
+              <td></td>
+        <td></td>
+        <td></td>
+              <td></td>
+        <td></td>
+        <td></td>
+              <td></td>
+        <td></td>
+        <td></td>
+              <td></td>
+        <td></td>
+        <td></td>
+              <td></td>
+        <td></td>
+        <td></td>
+              <td></td>
+        <td></td>
+        <td></td>
+              <td></td>
+        <td></td>
+        <td></td>
+              <td></td>
+        <td></td>
+        <td></td>
+              <td></td>
+        <td></td>
+        <td></td>
+              <td></td>
+        <td></td>
+        <td></td>
+              <td></td>
+        <td></td>
+        <td></td>
+              <td></td>
+        <td></td>
+        <td></td>
+              <td></td>
+        <td></td>
+        <td></td>
+              <td></td>
+        <td></td>
+        <td></td>
+              <td></td>
+        <td></td>
+        <td></td>
+              <td></td>
+        <td></td>
+        <td></td>
+              <td></td>
+        <td></td>
+        <td></td>
+              <td></td>
+        <td></td>
+        <td></td>
+              <td></td>
+        <td></td>
+        <td></td>
+              <td></td>
+        <td></td>
+        <td></td>
+            </tr>
+                  <tr>
+          <th>1. Cotton(lint)</th>
+          <td></td>
+                    <td>
+
+          </td>
+          <td><b>
+            Bales</b>
+          </td>
+          <td><b>
+            Bales/Hectare</b>
+          </td>
+                  <td>
+
+          </td>
+          <td><b>
+            Bales</b>
+          </td>
+          <td><b>
+            Bales/Hectare</b>
+          </td>
+                  <td>
+
+          </td>
+          <td><b>
+            Bales</b>
+          </td>
+          <td><b>
+            Bales/Hectare</b>
+          </td>
+                  <td>
+
+          </td>
+          <td><b>
+            Bales</b>
+          </td>
+          <td><b>
+            Bales/Hectare</b>
+          </td>
+                  <td>
+
+          </td>
+          <td><b>
+            Bales</b>
+          </td>
+          <td><b>
+            Bales/Hectare</b>
+          </td>
+                  <td>
+
+          </td>
+          <td><b>
+            Bales</b>
+          </td>
+          <td><b>
+            Bales/Hectare</b>
+          </td>
+                  <td>
+
+          </td>
+          <td><b>
+            Bales</b>
+          </td>
+          <td><b>
+            Bales/Hectare</b>
+          </td>
+                  <td>
+
+          </td>
+          <td><b>
+            Bales</b>
+          </td>
+          <td><b>
+            Bales/Hectare</b>
+          </td>
+                  <td>
+
+          </td>
+          <td><b>
+            Bales</b>
+          </td>
+          <td><b>
+            Bales/Hectare</b>
+          </td>
+                  <td>
+
+          </td>
+          <td><b>
+            Bales</b>
+          </td>
+          <td><b>
+            Bales/Hectare</b>
+          </td>
+                  <td>
+
+          </td>
+          <td><b>
+            Bales</b>
+          </td>
+          <td><b>
+            Bales/Hectare</b>
+          </td>
+                  <td>
+
+          </td>
+          <td><b>
+            Bales</b>
+          </td>
+          <td><b>
+            Bales/Hectare</b>
+          </td>
+                  <td>
+
+          </td>
+          <td><b>
+            Bales</b>
+          </td>
+          <td><b>
+            Bales/Hectare</b>
+          </td>
+                  <td>
+
+          </td>
+          <td><b>
+            Bales</b>
+          </td>
+          <td><b>
+            Bales/Hectare</b>
+          </td>
+                  <td>
+
+          </td>
+          <td><b>
+            Bales</b>
+          </td>
+          <td><b>
+            Bales/Hectare</b>
+          </td>
+                  <td>
+
+          </td>
+          <td><b>
+            Bales</b>
+          </td>
+          <td><b>
+            Bales/Hectare</b>
+          </td>
+                  <td>
+
+          </td>
+          <td><b>
+            Bales</b>
+          </td>
+          <td><b>
+            Bales/Hectare</b>
+          </td>
+                  <td>
+
+          </td>
+          <td><b>
+            Bales</b>
+          </td>
+          <td><b>
+            Bales/Hectare</b>
+          </td>
+                  <td>
+
+          </td>
+          <td><b>
+            Bales</b>
+          </td>
+          <td><b>
+            Bales/Hectare</b>
+          </td>
+                  <td>
+
+          </td>
+          <td><b>
+            Bales</b>
+          </td>
+          <td><b>
+            Bales/Hectare</b>
+          </td>
+                  <td>
+
+          </td>
+          <td><b>
+            Bales</b>
+          </td>
+          <td><b>
+            Bales/Hectare</b>
+          </td>
+                  <td>
+
+          </td>
+          <td><b>
+            Bales</b>
+          </td>
+          <td><b>
+            Bales/Hectare</b>
+          </td>
+                  <td>
+
+          </td>
+          <td><b>
+            Bales</b>
+          </td>
+          <td><b>
+            Bales/Hectare</b>
+          </td>
+                  <td>
+
+          </td>
+          <td><b>
+            Bales</b>
+          </td>
+          <td><b>
+            Bales/Hectare</b>
+          </td>
+                  <td>
+
+          </td>
+          <td><b>
+            Bales</b>
+          </td>
+          <td><b>
+            Bales/Hectare</b>
+          </td>
+                  <td>
+
+          </td>
+          <td><b>
+            Bales</b>
+          </td>
+          <td><b>
+            Bales/Hectare</b>
+          </td>
+                </tr>
+                      <tr>
+            <td rowspan="3">1. Kolhapur</td>
+            <td>Kharif</td>
+                        <td>
+                          </td>
+            <td>
+                          </td>
+            <td>
+                          </td>
+                      <td>
+              100            </td>
+            <td>
+              100            </td>
+            <td>
+              1.00            </td>
+                      <td>
+              100            </td>
+            <td>
+              100            </td>
+            <td>
+              1.00            </td>
+                      <td>
+              100            </td>
+            <td>
+              100            </td>
+            <td>
+              1.00            </td>
+                      <td>
+              100            </td>
+            <td>
+              100            </td>
+            <td>
+              1.00            </td>
+                      <td>
+              100            </td>
+            <td>
+              100            </td>
+            <td>
+              1.00            </td>
+                      <td>
+              100            </td>
+            <td>
+              100            </td>
+            <td>
+              1.00            </td>
+                      <td>
+              100            </td>
+            <td>
+              100            </td>
+            <td>
+              1.00            </td>
+                      <td>
+              100            </td>
+            <td>
+              100            </td>
+            <td>
+              1.00            </td>
+                      <td>
+              100            </td>
+            <td>
+              200            </td>
+            <td>
+              2.00            </td>
+                      <td>
+              100            </td>
+            <td>
+              100            </td>
+            <td>
+              1.00            </td>
+                      <td>
+              100            </td>
+            <td>
+              200            </td>
+            <td>
+              2.00            </td>
+                      <td>
+              100            </td>
+            <td>
+              100            </td>
+            <td>
+              1.00            </td>
+                      <td>
+              100            </td>
+            <td>
+              200            </td>
+            <td>
+              2.00            </td>
+                      <td>
+                          </td>
+            <td>
+                          </td>
+            <td>
+                          </td>
+                      <td>
+                          </td>
+            <td>
+                          </td>
+            <td>
+                          </td>
+                      <td>
+                          </td>
+            <td>
+                          </td>
+            <td>
+                          </td>
+                      <td>
+                          </td>
+            <td>
+                          </td>
+            <td>
+                          </td>
+                      <td>
+                          </td>
+            <td>
+                          </td>
+            <td>
+                          </td>
+                      <td>
+                          </td>
+            <td>
+                          </td>
+            <td>
+                          </td>
+                      <td>
+              13            </td>
+            <td>
+              12            </td>
+            <td>
+              0.92            </td>
+                      <td>
+                          </td>
+            <td>
+                          </td>
+            <td>
+                          </td>
+                      <td>
+                          </td>
+            <td>
+                          </td>
+            <td>
+                          </td>
+                      <td>
+                          </td>
+            <td>
+                          </td>
+            <td>
+                          </td>
+                      <td>
+                          </td>
+            <td>
+                          </td>
+            <td>
+                          </td>
+                      <td>
+                          </td>
+            <td>
+                          </td>
+            <td>
+                          </td>
+                    </tr>
+                            <tr>
+
+                <td>Whole Year</td>
+                                <td>
+                  1                </td>
+                <td>
+                  100                </td>
+                <td>
+                  100.00                </td>
+                              <td>
+                                  </td>
+                <td>
+                                  </td>
+                <td>
+                                  </td>
+                              <td>
+                                  </td>
+                <td>
+                                  </td>
+                <td>
+                                  </td>
+                              <td>
+                                  </td>
+                <td>
+                                  </td>
+                <td>
+                                  </td>
+                              <td>
+                                  </td>
+                <td>
+                                  </td>
+                <td>
+                                  </td>
+                              <td>
+                                  </td>
+                <td>
+                                  </td>
+                <td>
+                                  </td>
+                              <td>
+                                  </td>
+                <td>
+                                  </td>
+                <td>
+                                  </td>
+                              <td>
+                                  </td>
+                <td>
+                                  </td>
+                <td>
+                                  </td>
+                              <td>
+                                  </td>
+                <td>
+                                  </td>
+                <td>
+                                  </td>
+                              <td>
+                                  </td>
+                <td>
+                                  </td>
+                <td>
+                                  </td>
+                              <td>
+                                  </td>
+                <td>
+                                  </td>
+                <td>
+                                  </td>
+                              <td>
+                                  </td>
+                <td>
+                                  </td>
+                <td>
+                                  </td>
+                              <td>
+                                  </td>
+                <td>
+                                  </td>
+                <td>
+                                  </td>
+                              <td>
+                                  </td>
+                <td>
+                                  </td>
+                <td>
+                                  </td>
+                              <td>
+                                  </td>
+                <td>
+                                  </td>
+                <td>
+                                  </td>
+                              <td>
+                                  </td>
+                <td>
+                                  </td>
+                <td>
+                                  </td>
+                              <td>
+                                  </td>
+                <td>
+                                  </td>
+                <td>
+                                  </td>
+                              <td>
+                                  </td>
+                <td>
+                                  </td>
+                <td>
+                                  </td>
+                              <td>
+                                  </td>
+                <td>
+                                  </td>
+                <td>
+                                  </td>
+                              <td>
+                                  </td>
+                <td>
+                                  </td>
+                <td>
+                                  </td>
+                              <td>
+                                  </td>
+                <td>
+                                  </td>
+                <td>
+                                  </td>
+                              <td>
+                                  </td>
+                <td>
+                                  </td>
+                <td>
+                                  </td>
+                              <td>
+                                  </td>
+                <td>
+                                  </td>
+                <td>
+                                  </td>
+                              <td>
+                                  </td>
+                <td>
+                                  </td>
+                <td>
+                                  </td>
+                              <td>
+                                  </td>
+                <td>
+                                  </td>
+                <td>
+                                  </td>
+                              <td>
+                                  </td>
+                <td>
+                                  </td>
+                <td>
+                                  </td>
+                            </tr>
+                              <tr>
+
+              <td><b>Total</b></td>
+              
+              <td><b>
+                1                </b>
+              </td>
+              <td><b>
+                100                </b>
+              </td>
+              <td><b>100              </b>
+              </td>
+            
+              <td><b>
+                100                </b>
+              </td>
+              <td><b>
+                100                </b>
+              </td>
+              <td><b>1              </b>
+              </td>
+            
+              <td><b>
+                100                </b>
+              </td>
+              <td><b>
+                100                </b>
+              </td>
+              <td><b>1              </b>
+              </td>
+            
+              <td><b>
+                100                </b>
+              </td>
+              <td><b>
+                100                </b>
+              </td>
+              <td><b>1              </b>
+              </td>
+            
+              <td><b>
+                100                </b>
+              </td>
+              <td><b>
+                100                </b>
+              </td>
+              <td><b>1              </b>
+              </td>
+            
+              <td><b>
+                100                </b>
+              </td>
+              <td><b>
+                100                </b>
+              </td>
+              <td><b>1              </b>
+              </td>
+            
+              <td><b>
+                100                </b>
+              </td>
+              <td><b>
+                100                </b>
+              </td>
+              <td><b>1              </b>
+              </td>
+            
+              <td><b>
+                100                </b>
+              </td>
+              <td><b>
+                100                </b>
+              </td>
+              <td><b>1              </b>
+              </td>
+            
+              <td><b>
+                100                </b>
+              </td>
+              <td><b>
+                100                </b>
+              </td>
+              <td><b>1              </b>
+              </td>
+            
+              <td><b>
+                100                </b>
+              </td>
+              <td><b>
+                200                </b>
+              </td>
+              <td><b>2              </b>
+              </td>
+            
+              <td><b>
+                100                </b>
+              </td>
+              <td><b>
+                100                </b>
+              </td>
+              <td><b>1              </b>
+              </td>
+            
+              <td><b>
+                100                </b>
+              </td>
+              <td><b>
+                200                </b>
+              </td>
+              <td><b>2              </b>
+              </td>
+            
+              <td><b>
+                100                </b>
+              </td>
+              <td><b>
+                100                </b>
+              </td>
+              <td><b>1              </b>
+              </td>
+            
+              <td><b>
+                100                </b>
+              </td>
+              <td><b>
+                200                </b>
+              </td>
+              <td><b>2              </b>
+              </td>
+            
+              <td><b>
+                                </b>
+              </td>
+              <td><b>
+                                </b>
+              </td>
+              <td><b>0              </b>
+              </td>
+            
+              <td><b>
+                                </b>
+              </td>
+              <td><b>
+                                </b>
+              </td>
+              <td><b>0              </b>
+              </td>
+            
+              <td><b>
+                                </b>
+              </td>
+              <td><b>
+                                </b>
+              </td>
+              <td><b>0              </b>
+              </td>
+            
+              <td><b>
+                                </b>
+              </td>
+              <td><b>
+                                </b>
+              </td>
+              <td><b>0              </b>
+              </td>
+            
+              <td><b>
+                                </b>
+              </td>
+              <td><b>
+                                </b>
+              </td>
+              <td><b>0              </b>
+              </td>
+            
+              <td><b>
+                                </b>
+              </td>
+              <td><b>
+                                </b>
+              </td>
+              <td><b>0              </b>
+              </td>
+            
+              <td><b>
+                13                </b>
+              </td>
+              <td><b>
+                12                </b>
+              </td>
+              <td><b>0.92              </b>
+              </td>
+            
+              <td><b>
+                                </b>
+              </td>
+              <td><b>
+                                </b>
+              </td>
+              <td><b>0              </b>
+              </td>
+            
+              <td><b>
+                                </b>
+              </td>
+              <td><b>
+                                </b>
+              </td>
+              <td><b>0              </b>
+              </td>
+            
+              <td><b>
+                                </b>
+              </td>
+              <td><b>
+                                </b>
+              </td>
+              <td><b>0              </b>
+              </td>
+            
+              <td><b>
+                                </b>
+              </td>
+              <td><b>
+                                </b>
+              </td>
+              <td><b>0              </b>
+              </td>
+            
+              <td><b>
+                                </b>
+              </td>
+              <td><b>
+                                </b>
+              </td>
+              <td><b>0              </b>
+              </td>
+                        </tr>
+                          <tr>
+            <td rowspan="3">2. Sangli</td>
+            <td>Kharif</td>
+                        <td>
+                          </td>
+            <td>
+                          </td>
+            <td>
+                          </td>
+                      <td>
+              3100            </td>
+            <td>
+              5300            </td>
+            <td>
+              1.71            </td>
+                      <td>
+              3300            </td>
+            <td>
+              7600            </td>
+            <td>
+              2.30            </td>
+                      <td>
+              3600            </td>
+            <td>
+              6500            </td>
+            <td>
+              1.81            </td>
+                      <td>
+              3100            </td>
+            <td>
+              3000            </td>
+            <td>
+              0.97            </td>
+                      <td>
+              3000            </td>
+            <td>
+              3300            </td>
+            <td>
+              1.10            </td>
+                      <td>
+              600            </td>
+            <td>
+              900            </td>
+            <td>
+              1.50            </td>
+                      <td>
+              1300            </td>
+            <td>
+              200            </td>
+            <td>
+              0.15            </td>
+                      <td>
+              2700            </td>
+            <td>
+              2400            </td>
+            <td>
+              0.89            </td>
+                      <td>
+              1600            </td>
+            <td>
+              1900            </td>
+            <td>
+              1.19            </td>
+                      <td>
+              1900            </td>
+            <td>
+              6300            </td>
+            <td>
+              3.32            </td>
+                      <td>
+              1500            </td>
+            <td>
+              1600            </td>
+            <td>
+              1.07            </td>
+                      <td>
+              2500            </td>
+            <td>
+              1800            </td>
+            <td>
+              0.72            </td>
+                      <td>
+              3500            </td>
+            <td>
+              4100            </td>
+            <td>
+              1.17            </td>
+                      <td>
+              3000            </td>
+            <td>
+              5200            </td>
+            <td>
+              1.73            </td>
+                      <td>
+              2600            </td>
+            <td>
+              8700            </td>
+            <td>
+              3.35            </td>
+                      <td>
+              2800            </td>
+            <td>
+              6200            </td>
+            <td>
+              2.21            </td>
+                      <td>
+              1400            </td>
+            <td>
+              1400            </td>
+            <td>
+              1.00            </td>
+                      <td>
+              1000            </td>
+            <td>
+              500            </td>
+            <td>
+              0.50            </td>
+                      <td>
+              600            </td>
+            <td>
+              1800            </td>
+            <td>
+              3.00            </td>
+                      <td>
+              254            </td>
+            <td>
+              200            </td>
+            <td>
+              0.79            </td>
+                      <td>
+              178            </td>
+            <td>
+              251            </td>
+            <td>
+              1.41            </td>
+                      <td>
+              95            </td>
+            <td>
+              179            </td>
+            <td>
+              1.88            </td>
+                      <td>
+              160            </td>
+            <td>
+              80            </td>
+            <td>
+              0.50            </td>
+                      <td>
+                          </td>
+            <td>
+                          </td>
+            <td>
+                          </td>
+                      <td>
+              125            </td>
+            <td>
+              278.790            </td>
+            <td>
+              2.23            </td>
+                    </tr>
+                            <tr>
+
+                <td>Whole Year</td>
+                                <td>
+                  32                </td>
+                <td>
+                  7500                </td>
+                <td>
+                  234.38                </td>
+                              <td>
+                                  </td>
+                <td>
+                                  </td>
+                <td>
+                                  </td>
+                              <td>
+                                  </td>
+                <td>
+                                  </td>
+                <td>
+                                  </td>
+                              <td>
+                                  </td>
+                <td>
+                                  </td>
+                <td>
+                                  </td>
+                              <td>
+                                  </td>
+                <td>
+                                  </td>
+                <td>
+                                  </td>
+                              <td>
+                                  </td>
+                <td>
+                                  </td>
+                <td>
+                                  </td>
+                              <td>
+                                  </td>
+                <td>
+                                  </td>
+                <td>
+                                  </td>
+                              <td>
+                                  </td>
+                <td>
+                                  </td>
+                <td>
+                                  </td>
+                              <td>
+                                  </td>
+                <td>
+                                  </td>
+                <td>
+                                  </td>
+                              <td>
+                                  </td>
+                <td>
+                                  </td>
+                <td>
+                                  </td>
+                              <td>
+                                  </td>
+                <td>
+                                  </td>
+                <td>
+                                  </td>
+                              <td>
+                                  </td>
+                <td>
+                                  </td>
+                <td>
+                                  </td>
+                              <td>
+                                  </td>
+                <td>
+                                  </td>
+                <td>
+                                  </td>
+                              <td>
+                                  </td>
+                <td>
+                                  </td>
+                <td>
+                                  </td>
+                              <td>
+                                  </td>
+                <td>
+                                  </td>
+                <td>
+                                  </td>
+                              <td>
+                                  </td>
+                <td>
+                                  </td>
+                <td>
+                                  </td>
+                              <td>
+                                  </td>
+                <td>
+                                  </td>
+                <td>
+                                  </td>
+                              <td>
+                                  </td>
+                <td>
+                                  </td>
+                <td>
+                                  </td>
+                              <td>
+                                  </td>
+                <td>
+                                  </td>
+                <td>
+                                  </td>
+                              <td>
+                                  </td>
+                <td>
+                                  </td>
+                <td>
+                                  </td>
+                              <td>
+                                  </td>
+                <td>
+                                  </td>
+                <td>
+                                  </td>
+                              <td>
+                                  </td>
+                <td>
+                                  </td>
+                <td>
+                                  </td>
+                              <td>
+                                  </td>
+                <td>
+                                  </td>
+                <td>
+                                  </td>
+                              <td>
+                                  </td>
+                <td>
+                                  </td>
+                <td>
+                                  </td>
+                              <td>
+                                  </td>
+                <td>
+                                  </td>
+                <td>
+                                  </td>
+                              <td>
+                                  </td>
+                <td>
+                                  </td>
+                <td>
+                                  </td>
+                            </tr>
+                              <tr>
+
+              <td><b>Total</b></td>
+              
+              <td><b>
+                32                </b>
+              </td>
+              <td><b>
+                7500                </b>
+              </td>
+              <td><b>234.38              </b>
+              </td>
+            
+              <td><b>
+                3100                </b>
+              </td>
+              <td><b>
+                5300                </b>
+              </td>
+              <td><b>1.71              </b>
+              </td>
+            
+              <td><b>
+                3300                </b>
+              </td>
+              <td><b>
+                7600                </b>
+              </td>
+              <td><b>2.3              </b>
+              </td>
+            
+              <td><b>
+                3600                </b>
+              </td>
+              <td><b>
+                6500                </b>
+              </td>
+              <td><b>1.81              </b>
+              </td>
+            
+              <td><b>
+                3100                </b>
+              </td>
+              <td><b>
+                3000                </b>
+              </td>
+              <td><b>0.97              </b>
+              </td>
+            
+              <td><b>
+                3000                </b>
+              </td>
+              <td><b>
+                3300                </b>
+              </td>
+              <td><b>1.1              </b>
+              </td>
+            
+              <td><b>
+                600                </b>
+              </td>
+              <td><b>
+                900                </b>
+              </td>
+              <td><b>1.5              </b>
+              </td>
+            
+              <td><b>
+                1300                </b>
+              </td>
+              <td><b>
+                200                </b>
+              </td>
+              <td><b>0.15              </b>
+              </td>
+            
+              <td><b>
+                2700                </b>
+              </td>
+              <td><b>
+                2400                </b>
+              </td>
+              <td><b>0.89              </b>
+              </td>
+            
+              <td><b>
+                1600                </b>
+              </td>
+              <td><b>
+                1900                </b>
+              </td>
+              <td><b>1.19              </b>
+              </td>
+            
+              <td><b>
+                1900                </b>
+              </td>
+              <td><b>
+                6300                </b>
+              </td>
+              <td><b>3.32              </b>
+              </td>
+            
+              <td><b>
+                1500                </b>
+              </td>
+              <td><b>
+                1600                </b>
+              </td>
+              <td><b>1.07              </b>
+              </td>
+            
+              <td><b>
+                2500                </b>
+              </td>
+              <td><b>
+                1800                </b>
+              </td>
+              <td><b>0.72              </b>
+              </td>
+            
+              <td><b>
+                3500                </b>
+              </td>
+              <td><b>
+                4100                </b>
+              </td>
+              <td><b>1.17              </b>
+              </td>
+            
+              <td><b>
+                3000                </b>
+              </td>
+              <td><b>
+                5200                </b>
+              </td>
+              <td><b>1.73              </b>
+              </td>
+            
+              <td><b>
+                2600                </b>
+              </td>
+              <td><b>
+                8700                </b>
+              </td>
+              <td><b>3.35              </b>
+              </td>
+            
+              <td><b>
+                2800                </b>
+              </td>
+              <td><b>
+                6200                </b>
+              </td>
+              <td><b>2.21              </b>
+              </td>
+            
+              <td><b>
+                1400                </b>
+              </td>
+              <td><b>
+                1400                </b>
+              </td>
+              <td><b>1              </b>
+              </td>
+            
+              <td><b>
+                1000                </b>
+              </td>
+              <td><b>
+                500                </b>
+              </td>
+              <td><b>0.5              </b>
+              </td>
+            
+              <td><b>
+                600                </b>
+              </td>
+              <td><b>
+                1800                </b>
+              </td>
+              <td><b>3              </b>
+              </td>
+            
+              <td><b>
+                254                </b>
+              </td>
+              <td><b>
+                200                </b>
+              </td>
+              <td><b>0.79              </b>
+              </td>
+            
+              <td><b>
+                178                </b>
+              </td>
+              <td><b>
+                251                </b>
+              </td>
+              <td><b>1.41              </b>
+              </td>
+            
+              <td><b>
+                95                </b>
+              </td>
+              <td><b>
+                179                </b>
+              </td>
+              <td><b>1.88              </b>
+              </td>
+            
+              <td><b>
+                160                </b>
+              </td>
+              <td><b>
+                80                </b>
+              </td>
+              <td><b>0.5              </b>
+              </td>
+            
+              <td><b>
+                                </b>
+              </td>
+              <td><b>
+                                </b>
+              </td>
+              <td><b>0              </b>
+              </td>
+            
+              <td><b>
+                125                </b>
+              </td>
+              <td><b>
+                278.790                </b>
+              </td>
+              <td><b>2.23              </b>
+              </td>
+                        </tr>
+                          <tr>
+            <td rowspan="3">3. Satara</td>
+            <td>Kharif</td>
+                        <td>
+                          </td>
+            <td>
+                          </td>
+            <td>
+                          </td>
+                      <td>
+              4700            </td>
+            <td>
+              8100            </td>
+            <td>
+              1.72            </td>
+                      <td>
+              5400            </td>
+            <td>
+              12600            </td>
+            <td>
+              2.33            </td>
+                      <td>
+              5600            </td>
+            <td>
+              10600            </td>
+            <td>
+              1.89            </td>
+                      <td>
+              3100            </td>
+            <td>
+              3000            </td>
+            <td>
+              0.97            </td>
+                      <td>
+              3600            </td>
+            <td>
+              4100            </td>
+            <td>
+              1.14            </td>
+                      <td>
+              600            </td>
+            <td>
+              900            </td>
+            <td>
+              1.50            </td>
+                      <td>
+              600            </td>
+            <td>
+              600            </td>
+            <td>
+              1.00            </td>
+                      <td>
+              4700            </td>
+            <td>
+              4300            </td>
+            <td>
+              0.91            </td>
+                      <td>
+              4000            </td>
+            <td>
+              4400            </td>
+            <td>
+              1.10            </td>
+                      <td>
+              3200            </td>
+            <td>
+              10800            </td>
+            <td>
+              3.38            </td>
+                      <td>
+              1400            </td>
+            <td>
+              1500            </td>
+            <td>
+              1.07            </td>
+                      <td>
+              1600            </td>
+            <td>
+              1100            </td>
+            <td>
+              0.69            </td>
+                      <td>
+              1600            </td>
+            <td>
+              1300            </td>
+            <td>
+              0.81            </td>
+                      <td>
+              1000            </td>
+            <td>
+              1700            </td>
+            <td>
+              1.70            </td>
+                      <td>
+              100            </td>
+            <td>
+              300            </td>
+            <td>
+              3.00            </td>
+                      <td>
+              200            </td>
+            <td>
+              500            </td>
+            <td>
+              2.50            </td>
+                      <td>
+              100            </td>
+            <td>
+              100            </td>
+            <td>
+              1.00            </td>
+                      <td>
+              100            </td>
+            <td>
+              30            </td>
+            <td>
+              0.30            </td>
+                      <td>
+              100            </td>
+            <td>
+              200            </td>
+            <td>
+              2.00            </td>
+                      <td>
+              85            </td>
+            <td>
+              100            </td>
+            <td>
+              1.18            </td>
+                      <td>
+              21            </td>
+            <td>
+              37            </td>
+            <td>
+              1.76            </td>
+                      <td>
+              14            </td>
+            <td>
+              26            </td>
+            <td>
+              1.86            </td>
+                      <td>
+              9            </td>
+            <td>
+              5            </td>
+            <td>
+              0.56            </td>
+                      <td>
+              162            </td>
+            <td>
+              243            </td>
+            <td>
+              1.50            </td>
+                      <td>
+              503.36            </td>
+            <td>
+              1088.810            </td>
+            <td>
+              2.16            </td>
+                    </tr>
+                            <tr>
+
+                <td>Whole Year</td>
+                                <td>
+                  45                </td>
+                <td>
+                  10600                </td>
+                <td>
+                  235.56                </td>
+                              <td>
+                                  </td>
+                <td>
+                                  </td>
+                <td>
+                                  </td>
+                              <td>
+                                  </td>
+                <td>
+                                  </td>
+                <td>
+                                  </td>
+                              <td>
+                                  </td>
+                <td>
+                                  </td>
+                <td>
+                                  </td>
+                              <td>
+                                  </td>
+                <td>
+                                  </td>
+                <td>
+                                  </td>
+                              <td>
+                                  </td>
+                <td>
+                                  </td>
+                <td>
+                                  </td>
+                              <td>
+                                  </td>
+                <td>
+                                  </td>
+                <td>
+                                  </td>
+                              <td>
+                                  </td>
+                <td>
+                                  </td>
+                <td>
+                                  </td>
+                              <td>
+                                  </td>
+                <td>
+                                  </td>
+                <td>
+                                  </td>
+                              <td>
+                                  </td>
+                <td>
+                                  </td>
+                <td>
+                                  </td>
+                              <td>
+                                  </td>
+                <td>
+                                  </td>
+                <td>
+                                  </td>
+                              <td>
+                                  </td>
+                <td>
+                                  </td>
+                <td>
+                                  </td>
+                              <td>
+                                  </td>
+                <td>
+                                  </td>
+                <td>
+                                  </td>
+                              <td>
+                                  </td>
+                <td>
+                                  </td>
+                <td>
+                                  </td>
+                              <td>
+                                  </td>
+                <td>
+                                  </td>
+                <td>
+                                  </td>
+                              <td>
+                                  </td>
+                <td>
+                                  </td>
+                <td>
+                                  </td>
+                              <td>
+                                  </td>
+                <td>
+                                  </td>
+                <td>
+                                  </td>
+                              <td>
+                                  </td>
+                <td>
+                                  </td>
+                <td>
+                                  </td>
+                              <td>
+                                  </td>
+                <td>
+                                  </td>
+                <td>
+                                  </td>
+                              <td>
+                                  </td>
+                <td>
+                                  </td>
+                <td>
+                                  </td>
+                              <td>
+                                  </td>
+                <td>
+                                  </td>
+                <td>
+                                  </td>
+                              <td>
+                                  </td>
+                <td>
+                                  </td>
+                <td>
+                                  </td>
+                              <td>
+                                  </td>
+                <td>
+                                  </td>
+                <td>
+                                  </td>
+                              <td>
+                                  </td>
+                <td>
+                                  </td>
+                <td>
+                                  </td>
+                              <td>
+                                  </td>
+                <td>
+                                  </td>
+                <td>
+                                  </td>
+                              <td>
+                                  </td>
+                <td>
+                                  </td>
+                <td>
+                                  </td>
+                            </tr>
+                              <tr>
+
+              <td><b>Total</b></td>
+              
+              <td><b>
+                45                </b>
+              </td>
+              <td><b>
+                10600                </b>
+              </td>
+              <td><b>235.56              </b>
+              </td>
+            
+              <td><b>
+                4700                </b>
+              </td>
+              <td><b>
+                8100                </b>
+              </td>
+              <td><b>1.72              </b>
+              </td>
+            
+              <td><b>
+                5400                </b>
+              </td>
+              <td><b>
+                12600                </b>
+              </td>
+              <td><b>2.33              </b>
+              </td>
+            
+              <td><b>
+                5600                </b>
+              </td>
+              <td><b>
+                10600                </b>
+              </td>
+              <td><b>1.89              </b>
+              </td>
+            
+              <td><b>
+                3100                </b>
+              </td>
+              <td><b>
+                3000                </b>
+              </td>
+              <td><b>0.97              </b>
+              </td>
+            
+              <td><b>
+                3600                </b>
+              </td>
+              <td><b>
+                4100                </b>
+              </td>
+              <td><b>1.14              </b>
+              </td>
+            
+              <td><b>
+                600                </b>
+              </td>
+              <td><b>
+                900                </b>
+              </td>
+              <td><b>1.5              </b>
+              </td>
+            
+              <td><b>
+                600                </b>
+              </td>
+              <td><b>
+                600                </b>
+              </td>
+              <td><b>1              </b>
+              </td>
+            
+              <td><b>
+                4700                </b>
+              </td>
+              <td><b>
+                4300                </b>
+              </td>
+              <td><b>0.91              </b>
+              </td>
+            
+              <td><b>
+                4000                </b>
+              </td>
+              <td><b>
+                4400                </b>
+              </td>
+              <td><b>1.1              </b>
+              </td>
+            
+              <td><b>
+                3200                </b>
+              </td>
+              <td><b>
+                10800                </b>
+              </td>
+              <td><b>3.38              </b>
+              </td>
+            
+              <td><b>
+                1400                </b>
+              </td>
+              <td><b>
+                1500                </b>
+              </td>
+              <td><b>1.07              </b>
+              </td>
+            
+              <td><b>
+                1600                </b>
+              </td>
+              <td><b>
+                1100                </b>
+              </td>
+              <td><b>0.69              </b>
+              </td>
+            
+              <td><b>
+                1600                </b>
+              </td>
+              <td><b>
+                1300                </b>
+              </td>
+              <td><b>0.81              </b>
+              </td>
+            
+              <td><b>
+                1000                </b>
+              </td>
+              <td><b>
+                1700                </b>
+              </td>
+              <td><b>1.7              </b>
+              </td>
+            
+              <td><b>
+                100                </b>
+              </td>
+              <td><b>
+                300                </b>
+              </td>
+              <td><b>3              </b>
+              </td>
+            
+              <td><b>
+                200                </b>
+              </td>
+              <td><b>
+                500                </b>
+              </td>
+              <td><b>2.5              </b>
+              </td>
+            
+              <td><b>
+                100                </b>
+              </td>
+              <td><b>
+                100                </b>
+              </td>
+              <td><b>1              </b>
+              </td>
+            
+              <td><b>
+                100                </b>
+              </td>
+              <td><b>
+                30                </b>
+              </td>
+              <td><b>0.3              </b>
+              </td>
+            
+              <td><b>
+                100                </b>
+              </td>
+              <td><b>
+                200                </b>
+              </td>
+              <td><b>2              </b>
+              </td>
+            
+              <td><b>
+                85                </b>
+              </td>
+              <td><b>
+                100                </b>
+              </td>
+              <td><b>1.18              </b>
+              </td>
+            
+              <td><b>
+                21                </b>
+              </td>
+              <td><b>
+                37                </b>
+              </td>
+              <td><b>1.76              </b>
+              </td>
+            
+              <td><b>
+                14                </b>
+              </td>
+              <td><b>
+                26                </b>
+              </td>
+              <td><b>1.86              </b>
+              </td>
+            
+              <td><b>
+                9                </b>
+              </td>
+              <td><b>
+                5                </b>
+              </td>
+              <td><b>0.56              </b>
+              </td>
+            
+              <td><b>
+                162                </b>
+              </td>
+              <td><b>
+                243                </b>
+              </td>
+              <td><b>1.5              </b>
+              </td>
+            
+              <td><b>
+                503.36                </b>
+              </td>
+              <td><b>
+                1088.810                </b>
+              </td>
+              <td><b>2.16              </b>
+              </td>
+                        </tr>
+                    <tr>
+
+      <td><b>Total (Cotton(lint))</b></td>
+      <td>&nbsp;</td>
+      
+      <td><b>
+        78        </b>
+      </td>
+      <td><b>
+        18200        </b>
+      </td>
+      <td><b>233.33      </b>
+      </td>
+    
+      <td><b>
+        7900        </b>
+      </td>
+      <td><b>
+        13500        </b>
+      </td>
+      <td><b>1.71      </b>
+      </td>
+    
+      <td><b>
+        8800        </b>
+      </td>
+      <td><b>
+        20300        </b>
+      </td>
+      <td><b>2.31      </b>
+      </td>
+    
+      <td><b>
+        9300        </b>
+      </td>
+      <td><b>
+        17200        </b>
+      </td>
+      <td><b>1.85      </b>
+      </td>
+    
+      <td><b>
+        6300        </b>
+      </td>
+      <td><b>
+        6100        </b>
+      </td>
+      <td><b>0.97      </b>
+      </td>
+    
+      <td><b>
+        6700        </b>
+      </td>
+      <td><b>
+        7500        </b>
+      </td>
+      <td><b>1.12      </b>
+      </td>
+    
+      <td><b>
+        1300        </b>
+      </td>
+      <td><b>
+        1900        </b>
+      </td>
+      <td><b>1.46      </b>
+      </td>
+    
+      <td><b>
+        2000        </b>
+      </td>
+      <td><b>
+        900        </b>
+      </td>
+      <td><b>0.45      </b>
+      </td>
+    
+      <td><b>
+        7500        </b>
+      </td>
+      <td><b>
+        6800        </b>
+      </td>
+      <td><b>0.91      </b>
+      </td>
+    
+      <td><b>
+        5700        </b>
+      </td>
+      <td><b>
+        6500        </b>
+      </td>
+      <td><b>1.14      </b>
+      </td>
+    
+      <td><b>
+        5200        </b>
+      </td>
+      <td><b>
+        17200        </b>
+      </td>
+      <td><b>3.31      </b>
+      </td>
+    
+      <td><b>
+        3000        </b>
+      </td>
+      <td><b>
+        3300        </b>
+      </td>
+      <td><b>1.1      </b>
+      </td>
+    
+      <td><b>
+        4200        </b>
+      </td>
+      <td><b>
+        3000        </b>
+      </td>
+      <td><b>0.71      </b>
+      </td>
+    
+      <td><b>
+        5200        </b>
+      </td>
+      <td><b>
+        5600        </b>
+      </td>
+      <td><b>1.08      </b>
+      </td>
+    
+      <td><b>
+        4000        </b>
+      </td>
+      <td><b>
+        6900        </b>
+      </td>
+      <td><b>1.73      </b>
+      </td>
+    
+      <td><b>
+        2700        </b>
+      </td>
+      <td><b>
+        9000        </b>
+      </td>
+      <td><b>3.33      </b>
+      </td>
+    
+      <td><b>
+        3000        </b>
+      </td>
+      <td><b>
+        6700        </b>
+      </td>
+      <td><b>2.23      </b>
+      </td>
+    
+      <td><b>
+        1500        </b>
+      </td>
+      <td><b>
+        1500        </b>
+      </td>
+      <td><b>1      </b>
+      </td>
+    
+      <td><b>
+        1100        </b>
+      </td>
+      <td><b>
+        530        </b>
+      </td>
+      <td><b>0.48      </b>
+      </td>
+    
+      <td><b>
+        700        </b>
+      </td>
+      <td><b>
+        2000        </b>
+      </td>
+      <td><b>2.86      </b>
+      </td>
+    
+      <td><b>
+        352        </b>
+      </td>
+      <td><b>
+        312        </b>
+      </td>
+      <td><b>0.89      </b>
+      </td>
+    
+      <td><b>
+        199        </b>
+      </td>
+      <td><b>
+        288        </b>
+      </td>
+      <td><b>1.45      </b>
+      </td>
+    
+      <td><b>
+        109        </b>
+      </td>
+      <td><b>
+        205        </b>
+      </td>
+      <td><b>1.88      </b>
+      </td>
+    
+      <td><b>
+        169        </b>
+      </td>
+      <td><b>
+        85        </b>
+      </td>
+      <td><b>0.5      </b>
+      </td>
+    
+      <td><b>
+        162        </b>
+      </td>
+      <td><b>
+        243        </b>
+      </td>
+      <td><b>1.5      </b>
+      </td>
+    
+      <td><b>
+        628.36        </b>
+      </td>
+      <td><b>
+        1367.6        </b>
+      </td>
+      <td><b>2.18      </b>
+      </td>
+        </tr>
+          <tr>
+          <th>2. Rice</th>
+          <td></td>
+                    <td>
+
+          </td>
+          <td><b>
+            </b>
+          </td>
+          <td><b>
+            </b>
+          </td>
+                  <td>
+
+          </td>
+          <td><b>
+            </b>
+          </td>
+          <td><b>
+            </b>
+          </td>
+                  <td>
+
+          </td>
+          <td><b>
+            </b>
+          </td>
+          <td><b>
+            </b>
+          </td>
+                  <td>
+
+          </td>
+          <td><b>
+            </b>
+          </td>
+          <td><b>
+            </b>
+          </td>
+                  <td>
+
+          </td>
+          <td><b>
+            </b>
+          </td>
+          <td><b>
+            </b>
+          </td>
+                  <td>
+
+          </td>
+          <td><b>
+            </b>
+          </td>
+          <td><b>
+            </b>
+          </td>
+                  <td>
+
+          </td>
+          <td><b>
+            </b>
+          </td>
+          <td><b>
+            </b>
+          </td>
+                  <td>
+
+          </td>
+          <td><b>
+            </b>
+          </td>
+          <td><b>
+            </b>
+          </td>
+                  <td>
+
+          </td>
+          <td><b>
+            </b>
+          </td>
+          <td><b>
+            </b>
+          </td>
+                  <td>
+
+          </td>
+          <td><b>
+            </b>
+          </td>
+          <td><b>
+            </b>
+          </td>
+                  <td>
+
+          </td>
+          <td><b>
+            </b>
+          </td>
+          <td><b>
+            </b>
+          </td>
+                  <td>
+
+          </td>
+          <td><b>
+            </b>
+          </td>
+          <td><b>
+            </b>
+          </td>
+                  <td>
+
+          </td>
+          <td><b>
+            </b>
+          </td>
+          <td><b>
+            </b>
+          </td>
+                  <td>
+
+          </td>
+          <td><b>
+            </b>
+          </td>
+          <td><b>
+            </b>
+          </td>
+                  <td>
+
+          </td>
+          <td><b>
+            </b>
+          </td>
+          <td><b>
+            </b>
+          </td>
+                  <td>
+
+          </td>
+          <td><b>
+            </b>
+          </td>
+          <td><b>
+            </b>
+          </td>
+                  <td>
+
+          </td>
+          <td><b>
+            </b>
+          </td>
+          <td><b>
+            </b>
+          </td>
+                  <td>
+
+          </td>
+          <td><b>
+            </b>
+          </td>
+          <td><b>
+            </b>
+          </td>
+                  <td>
+
+          </td>
+          <td><b>
+            </b>
+          </td>
+          <td><b>
+            </b>
+          </td>
+                  <td>
+
+          </td>
+          <td><b>
+            </b>
+          </td>
+          <td><b>
+            </b>
+          </td>
+                  <td>
+
+          </td>
+          <td><b>
+            </b>
+          </td>
+          <td><b>
+            </b>
+          </td>
+                  <td>
+
+          </td>
+          <td><b>
+            </b>
+          </td>
+          <td><b>
+            </b>
+          </td>
+                  <td>
+
+          </td>
+          <td><b>
+            </b>
+          </td>
+          <td><b>
+            </b>
+          </td>
+                  <td>
+
+          </td>
+          <td><b>
+            </b>
+          </td>
+          <td><b>
+            </b>
+          </td>
+                  <td>
+
+          </td>
+          <td><b>
+            </b>
+          </td>
+          <td><b>
+            </b>
+          </td>
+                  <td>
+
+          </td>
+          <td><b>
+            </b>
+          </td>
+          <td><b>
+            </b>
+          </td>
+                </tr>
+                      <tr>
+            <td rowspan="3">1. Kolhapur</td>
+            <td>Kharif</td>
+                        <td>
+              1100            </td>
+            <td>
+              246100            </td>
+            <td>
+              223.73            </td>
+                      <td>
+              106000            </td>
+            <td>
+              289100            </td>
+            <td>
+              2.73            </td>
+                      <td>
+              103200            </td>
+            <td>
+              261900            </td>
+            <td>
+              2.54            </td>
+                      <td>
+              106300            </td>
+            <td>
+              232800            </td>
+            <td>
+              2.19            </td>
+                      <td>
+              105900            </td>
+            <td>
+              289400            </td>
+            <td>
+              2.73            </td>
+                      <td>
+              105600            </td>
+            <td>
+              233200            </td>
+            <td>
+              2.21            </td>
+                      <td>
+              106200            </td>
+            <td>
+              246100            </td>
+            <td>
+              2.32            </td>
+                      <td>
+              110500            </td>
+            <td>
+              279100            </td>
+            <td>
+              2.53            </td>
+                      <td>
+              108300            </td>
+            <td>
+              246100            </td>
+            <td>
+              2.27            </td>
+                      <td>
+              109800            </td>
+            <td>
+              284800            </td>
+            <td>
+              2.59            </td>
+                      <td>
+              111900            </td>
+            <td>
+              336200            </td>
+            <td>
+              3.00            </td>
+                      <td>
+              113800            </td>
+            <td>
+              285200            </td>
+            <td>
+              2.51            </td>
+                      <td>
+              112700            </td>
+            <td>
+              291800            </td>
+            <td>
+              2.59            </td>
+                      <td>
+              111500            </td>
+            <td>
+              321600            </td>
+            <td>
+              2.88            </td>
+                      <td>
+              104300            </td>
+            <td>
+              278900            </td>
+            <td>
+              2.67            </td>
+                      <td>
+              107800            </td>
+            <td>
+              282200            </td>
+            <td>
+              2.62            </td>
+                      <td>
+              108800            </td>
+            <td>
+              339600            </td>
+            <td>
+              3.12            </td>
+                      <td>
+              110900            </td>
+            <td>
+              335200            </td>
+            <td>
+              3.02            </td>
+                      <td>
+              111500            </td>
+            <td>
+              273300            </td>
+            <td>
+              2.45            </td>
+                      <td>
+              113800            </td>
+            <td>
+              396000            </td>
+            <td>
+              3.48            </td>
+                      <td>
+              109200            </td>
+            <td>
+              333300            </td>
+            <td>
+              3.05            </td>
+                      <td>
+              106512            </td>
+            <td>
+              327615            </td>
+            <td>
+              3.08            </td>
+                      <td>
+              111359            </td>
+            <td>
+              270993            </td>
+            <td>
+              2.43            </td>
+                      <td>
+              101775.35            </td>
+            <td>
+              341243.79            </td>
+            <td>
+              3.35            </td>
+                      <td>
+              95182            </td>
+            <td>
+              319462.31            </td>
+            <td>
+              3.36            </td>
+                      <td>
+              94433.27            </td>
+            <td>
+              290546.82            </td>
+            <td>
+              3.08            </td>
+                    </tr>
+                            <tr>
+
+                <td>Summer</td>
+                                <td>
+                  3                </td>
+                <td>
+                  8                </td>
+                <td>
+                  2.67                </td>
+                              <td>
+                  300                </td>
+                <td>
+                  700                </td>
+                <td>
+                  2.33                </td>
+                              <td>
+                  300                </td>
+                <td>
+                  700                </td>
+                <td>
+                  2.33                </td>
+                              <td>
+                  400                </td>
+                <td>
+                  900                </td>
+                <td>
+                  2.25                </td>
+                              <td>
+                  400                </td>
+                <td>
+                  1100                </td>
+                <td>
+                  2.75                </td>
+                              <td>
+                  500                </td>
+                <td>
+                  1500                </td>
+                <td>
+                  3.00                </td>
+                              <td>
+                  700                </td>
+                <td>
+                  2200                </td>
+                <td>
+                  3.14                </td>
+                              <td>
+                  600                </td>
+                <td>
+                  2200                </td>
+                <td>
+                  3.67                </td>
+                              <td>
+                  600                </td>
+                <td>
+                  1700                </td>
+                <td>
+                  2.83                </td>
+                              <td>
+                  600                </td>
+                <td>
+                  1600                </td>
+                <td>
+                  2.67                </td>
+                              <td>
+                  700                </td>
+                <td>
+                  2200                </td>
+                <td>
+                  3.14                </td>
+                              <td>
+                  600                </td>
+                <td>
+                  2000                </td>
+                <td>
+                  3.33                </td>
+                              <td>
+                  600                </td>
+                <td>
+                  1500                </td>
+                <td>
+                  2.50                </td>
+                              <td>
+                  500                </td>
+                <td>
+                  1600                </td>
+                <td>
+                  3.20                </td>
+                              <td>
+                  600                </td>
+                <td>
+                  2000                </td>
+                <td>
+                  3.33                </td>
+                              <td>
+                  700                </td>
+                <td>
+                  1800                </td>
+                <td>
+                  2.57                </td>
+                              <td>
+                  800                </td>
+                <td>
+                  2200                </td>
+                <td>
+                  2.75                </td>
+                              <td>
+                  900                </td>
+                <td>
+                  3400                </td>
+                <td>
+                  3.78                </td>
+                              <td>
+                  900                </td>
+                <td>
+                  3300                </td>
+                <td>
+                  3.67                </td>
+                              <td>
+                  400                </td>
+                <td>
+                  1800                </td>
+                <td>
+                  4.50                </td>
+                              <td>
+                  256                </td>
+                <td>
+                  1000                </td>
+                <td>
+                  3.91                </td>
+                              <td>
+                  390                </td>
+                <td>
+                  1330                </td>
+                <td>
+                  3.41                </td>
+                              <td>
+                  437                </td>
+                <td>
+                  1487                </td>
+                <td>
+                  3.40                </td>
+                              <td>
+                  484.24                </td>
+                <td>
+                  1274.33                </td>
+                <td>
+                  2.63                </td>
+                              <td>
+                  423.71                </td>
+                <td>
+                  1318.992                </td>
+                <td>
+                  3.11                </td>
+                              <td>
+                  296.6                </td>
+                <td>
+                  1173.055                </td>
+                <td>
+                  3.96                </td>
+                            </tr>
+                              <tr>
+
+              <td><b>Total</b></td>
+              
+              <td><b>
+                1103                </b>
+              </td>
+              <td><b>
+                246108                </b>
+              </td>
+              <td><b>223.13              </b>
+              </td>
+            
+              <td><b>
+                106300                </b>
+              </td>
+              <td><b>
+                289800                </b>
+              </td>
+              <td><b>2.73              </b>
+              </td>
+            
+              <td><b>
+                103500                </b>
+              </td>
+              <td><b>
+                262600                </b>
+              </td>
+              <td><b>2.54              </b>
+              </td>
+            
+              <td><b>
+                106700                </b>
+              </td>
+              <td><b>
+                233700                </b>
+              </td>
+              <td><b>2.19              </b>
+              </td>
+            
+              <td><b>
+                106300                </b>
+              </td>
+              <td><b>
+                290500                </b>
+              </td>
+              <td><b>2.73              </b>
+              </td>
+            
+              <td><b>
+                106100                </b>
+              </td>
+              <td><b>
+                234700                </b>
+              </td>
+              <td><b>2.21              </b>
+              </td>
+            
+              <td><b>
+                106900                </b>
+              </td>
+              <td><b>
+                248300                </b>
+              </td>
+              <td><b>2.32              </b>
+              </td>
+            
+              <td><b>
+                111100                </b>
+              </td>
+              <td><b>
+                281300                </b>
+              </td>
+              <td><b>2.53              </b>
+              </td>
+            
+              <td><b>
+                108900                </b>
+              </td>
+              <td><b>
+                247800                </b>
+              </td>
+              <td><b>2.28              </b>
+              </td>
+            
+              <td><b>
+                110400                </b>
+              </td>
+              <td><b>
+                286400                </b>
+              </td>
+              <td><b>2.59              </b>
+              </td>
+            
+              <td><b>
+                112600                </b>
+              </td>
+              <td><b>
+                338400                </b>
+              </td>
+              <td><b>3.01              </b>
+              </td>
+            
+              <td><b>
+                114400                </b>
+              </td>
+              <td><b>
+                287200                </b>
+              </td>
+              <td><b>2.51              </b>
+              </td>
+            
+              <td><b>
+                113300                </b>
+              </td>
+              <td><b>
+                293300                </b>
+              </td>
+              <td><b>2.59              </b>
+              </td>
+            
+              <td><b>
+                112000                </b>
+              </td>
+              <td><b>
+                323200                </b>
+              </td>
+              <td><b>2.89              </b>
+              </td>
+            
+              <td><b>
+                104900                </b>
+              </td>
+              <td><b>
+                280900                </b>
+              </td>
+              <td><b>2.68              </b>
+              </td>
+            
+              <td><b>
+                108500                </b>
+              </td>
+              <td><b>
+                284000                </b>
+              </td>
+              <td><b>2.62              </b>
+              </td>
+            
+              <td><b>
+                109600                </b>
+              </td>
+              <td><b>
+                341800                </b>
+              </td>
+              <td><b>3.12              </b>
+              </td>
+            
+              <td><b>
+                111800                </b>
+              </td>
+              <td><b>
+                338600                </b>
+              </td>
+              <td><b>3.03              </b>
+              </td>
+            
+              <td><b>
+                112400                </b>
+              </td>
+              <td><b>
+                276600                </b>
+              </td>
+              <td><b>2.46              </b>
+              </td>
+            
+              <td><b>
+                114200                </b>
+              </td>
+              <td><b>
+                397800                </b>
+              </td>
+              <td><b>3.48              </b>
+              </td>
+            
+              <td><b>
+                109456                </b>
+              </td>
+              <td><b>
+                334300                </b>
+              </td>
+              <td><b>3.05              </b>
+              </td>
+            
+              <td><b>
+                106902                </b>
+              </td>
+              <td><b>
+                328945                </b>
+              </td>
+              <td><b>3.08              </b>
+              </td>
+            
+              <td><b>
+                111796                </b>
+              </td>
+              <td><b>
+                272480                </b>
+              </td>
+              <td><b>2.44              </b>
+              </td>
+            
+              <td><b>
+                102259.59                </b>
+              </td>
+              <td><b>
+                342518.12                </b>
+              </td>
+              <td><b>3.35              </b>
+              </td>
+            
+              <td><b>
+                95605.71                </b>
+              </td>
+              <td><b>
+                320781.302                </b>
+              </td>
+              <td><b>3.36              </b>
+              </td>
+            
+              <td><b>
+                94729.87                </b>
+              </td>
+              <td><b>
+                291719.875                </b>
+              </td>
+              <td><b>3.08              </b>
+              </td>
+                        </tr>
+                          <tr>
+            <td rowspan="1">2. Sangli</td>
+            <td>Kharif</td>
+                        <td>
+              15700            </td>
+            <td>
+              32400            </td>
+            <td>
+              2.06            </td>
+                      <td>
+              16300            </td>
+            <td>
+              51500            </td>
+            <td>
+              3.16            </td>
+                      <td>
+              17900            </td>
+            <td>
+              47200            </td>
+            <td>
+              2.64            </td>
+                      <td>
+              18600            </td>
+            <td>
+              40400            </td>
+            <td>
+              2.17            </td>
+                      <td>
+              17700            </td>
+            <td>
+              47200            </td>
+            <td>
+              2.67            </td>
+                      <td>
+              18500            </td>
+            <td>
+              28400            </td>
+            <td>
+              1.54            </td>
+                      <td>
+              15600            </td>
+            <td>
+              39500            </td>
+            <td>
+              2.53            </td>
+                      <td>
+              17700            </td>
+            <td>
+              44200            </td>
+            <td>
+              2.50            </td>
+                      <td>
+              18100            </td>
+            <td>
+              39500            </td>
+            <td>
+              2.18            </td>
+                      <td>
+              18100            </td>
+            <td>
+              28900            </td>
+            <td>
+              1.60            </td>
+                      <td>
+              18700            </td>
+            <td>
+              43600            </td>
+            <td>
+              2.33            </td>
+                      <td>
+              18700            </td>
+            <td>
+              38700            </td>
+            <td>
+              2.07            </td>
+                      <td>
+              18700            </td>
+            <td>
+              35100            </td>
+            <td>
+              1.88            </td>
+                      <td>
+              20200            </td>
+            <td>
+              53900            </td>
+            <td>
+              2.67            </td>
+                      <td>
+              18100            </td>
+            <td>
+              33700            </td>
+            <td>
+              1.86            </td>
+                      <td>
+              17500            </td>
+            <td>
+              33700            </td>
+            <td>
+              1.93            </td>
+                      <td>
+              14500            </td>
+            <td>
+              25500            </td>
+            <td>
+              1.76            </td>
+                      <td>
+              15500            </td>
+            <td>
+              31400            </td>
+            <td>
+              2.03            </td>
+                      <td>
+              22600            </td>
+            <td>
+              43400            </td>
+            <td>
+              1.92            </td>
+                      <td>
+              16800            </td>
+            <td>
+              42900            </td>
+            <td>
+              2.55            </td>
+                      <td>
+              17000            </td>
+            <td>
+              39300            </td>
+            <td>
+              2.31            </td>
+                      <td>
+              15423            </td>
+            <td>
+              40619            </td>
+            <td>
+              2.63            </td>
+                      <td>
+              15472            </td>
+            <td>
+              19618            </td>
+            <td>
+              1.27            </td>
+                      <td>
+              15512.15            </td>
+            <td>
+              43546.04            </td>
+            <td>
+              2.81            </td>
+                      <td>
+              14931            </td>
+            <td>
+              36999.81            </td>
+            <td>
+              2.48            </td>
+                      <td>
+              14704.8            </td>
+            <td>
+              38937.54            </td>
+            <td>
+              2.65            </td>
+                    </tr>
+                        <tr>
+            <td rowspan="1">3. Satara</td>
+            <td>Kharif</td>
+                        <td>
+              41100            </td>
+            <td>
+              64300            </td>
+            <td>
+              1.56            </td>
+                      <td>
+              41500            </td>
+            <td>
+              100200            </td>
+            <td>
+              2.41            </td>
+                      <td>
+              44000            </td>
+            <td>
+              71100            </td>
+            <td>
+              1.62            </td>
+                      <td>
+              43900            </td>
+            <td>
+              51300            </td>
+            <td>
+              1.17            </td>
+                      <td>
+              44600            </td>
+            <td>
+              77200            </td>
+            <td>
+              1.73            </td>
+                      <td>
+              45400            </td>
+            <td>
+              71200            </td>
+            <td>
+              1.57            </td>
+                      <td>
+              44200            </td>
+            <td>
+              73400            </td>
+            <td>
+              1.66            </td>
+                      <td>
+              44100            </td>
+            <td>
+              72900            </td>
+            <td>
+              1.65            </td>
+                      <td>
+              43600            </td>
+            <td>
+              73400            </td>
+            <td>
+              1.68            </td>
+                      <td>
+              45000            </td>
+            <td>
+              93300            </td>
+            <td>
+              2.07            </td>
+                      <td>
+              49600            </td>
+            <td>
+              102400            </td>
+            <td>
+              2.06            </td>
+                      <td>
+              49700            </td>
+            <td>
+              109300            </td>
+            <td>
+              2.20            </td>
+                      <td>
+              50600            </td>
+            <td>
+              76900            </td>
+            <td>
+              1.52            </td>
+                      <td>
+              50800            </td>
+            <td>
+              82200            </td>
+            <td>
+              1.62            </td>
+                      <td>
+              50500            </td>
+            <td>
+              83000            </td>
+            <td>
+              1.64            </td>
+                      <td>
+              51000            </td>
+            <td>
+              70000            </td>
+            <td>
+              1.37            </td>
+                      <td>
+              50400            </td>
+            <td>
+              75600            </td>
+            <td>
+              1.50            </td>
+                      <td>
+              52900            </td>
+            <td>
+              94700            </td>
+            <td>
+              1.79            </td>
+                      <td>
+              52700            </td>
+            <td>
+              79700            </td>
+            <td>
+              1.51            </td>
+                      <td>
+              47000            </td>
+            <td>
+              82100            </td>
+            <td>
+              1.75            </td>
+                      <td>
+              45800            </td>
+            <td>
+              83000            </td>
+            <td>
+              1.81            </td>
+                      <td>
+              47026            </td>
+            <td>
+              109002            </td>
+            <td>
+              2.32            </td>
+                      <td>
+              49635            </td>
+            <td>
+              71367            </td>
+            <td>
+              1.44            </td>
+                      <td>
+              46954            </td>
+            <td>
+              108948.5            </td>
+            <td>
+              2.32            </td>
+                      <td>
+              45099.323            </td>
+            <td>
+              88918.679            </td>
+            <td>
+              1.97            </td>
+                      <td>
+              47710.76            </td>
+            <td>
+              93200.74            </td>
+            <td>
+              1.95            </td>
+                    </tr>
+                  <tr>
+
+      <td><b>Total (Rice)</b></td>
+      <td>&nbsp;</td>
+      
+      <td><b>
+        57903        </b>
+      </td>
+      <td><b>
+        342808        </b>
+      </td>
+      <td><b>5.92      </b>
+      </td>
+    
+      <td><b>
+        164100        </b>
+      </td>
+      <td><b>
+        441500        </b>
+      </td>
+      <td><b>2.69      </b>
+      </td>
+    
+      <td><b>
+        165400        </b>
+      </td>
+      <td><b>
+        380900        </b>
+      </td>
+      <td><b>2.3      </b>
+      </td>
+    
+      <td><b>
+        169200        </b>
+      </td>
+      <td><b>
+        325400        </b>
+      </td>
+      <td><b>1.92      </b>
+      </td>
+    
+      <td><b>
+        168600        </b>
+      </td>
+      <td><b>
+        414900        </b>
+      </td>
+      <td><b>2.46      </b>
+      </td>
+    
+      <td><b>
+        170000        </b>
+      </td>
+      <td><b>
+        334300        </b>
+      </td>
+      <td><b>1.97      </b>
+      </td>
+    
+      <td><b>
+        166700        </b>
+      </td>
+      <td><b>
+        361200        </b>
+      </td>
+      <td><b>2.17      </b>
+      </td>
+    
+      <td><b>
+        172900        </b>
+      </td>
+      <td><b>
+        398400        </b>
+      </td>
+      <td><b>2.3      </b>
+      </td>
+    
+      <td><b>
+        170600        </b>
+      </td>
+      <td><b>
+        360700        </b>
+      </td>
+      <td><b>2.11      </b>
+      </td>
+    
+      <td><b>
+        173500        </b>
+      </td>
+      <td><b>
+        408600        </b>
+      </td>
+      <td><b>2.36      </b>
+      </td>
+    
+      <td><b>
+        180900        </b>
+      </td>
+      <td><b>
+        484400        </b>
+      </td>
+      <td><b>2.68      </b>
+      </td>
+    
+      <td><b>
+        182800        </b>
+      </td>
+      <td><b>
+        435200        </b>
+      </td>
+      <td><b>2.38      </b>
+      </td>
+    
+      <td><b>
+        182600        </b>
+      </td>
+      <td><b>
+        405300        </b>
+      </td>
+      <td><b>2.22      </b>
+      </td>
+    
+      <td><b>
+        183000        </b>
+      </td>
+      <td><b>
+        459300        </b>
+      </td>
+      <td><b>2.51      </b>
+      </td>
+    
+      <td><b>
+        173500        </b>
+      </td>
+      <td><b>
+        397600        </b>
+      </td>
+      <td><b>2.29      </b>
+      </td>
+    
+      <td><b>
+        177000        </b>
+      </td>
+      <td><b>
+        387700        </b>
+      </td>
+      <td><b>2.19      </b>
+      </td>
+    
+      <td><b>
+        174500        </b>
+      </td>
+      <td><b>
+        442900        </b>
+      </td>
+      <td><b>2.54      </b>
+      </td>
+    
+      <td><b>
+        180200        </b>
+      </td>
+      <td><b>
+        464700        </b>
+      </td>
+      <td><b>2.58      </b>
+      </td>
+    
+      <td><b>
+        187700        </b>
+      </td>
+      <td><b>
+        399700        </b>
+      </td>
+      <td><b>2.13      </b>
+      </td>
+    
+      <td><b>
+        178000        </b>
+      </td>
+      <td><b>
+        522800        </b>
+      </td>
+      <td><b>2.94      </b>
+      </td>
+    
+      <td><b>
+        172256        </b>
+      </td>
+      <td><b>
+        456600        </b>
+      </td>
+      <td><b>2.65      </b>
+      </td>
+    
+      <td><b>
+        169351        </b>
+      </td>
+      <td><b>
+        478566        </b>
+      </td>
+      <td><b>2.83      </b>
+      </td>
+    
+      <td><b>
+        176903        </b>
+      </td>
+      <td><b>
+        363465        </b>
+      </td>
+      <td><b>2.05      </b>
+      </td>
+    
+      <td><b>
+        164725.74        </b>
+      </td>
+      <td><b>
+        495012.66        </b>
+      </td>
+      <td><b>3.01      </b>
+      </td>
+    
+      <td><b>
+        155636.033        </b>
+      </td>
+      <td><b>
+        446699.791        </b>
+      </td>
+      <td><b>2.87      </b>
+      </td>
+    
+      <td><b>
+        157145.43        </b>
+      </td>
+      <td><b>
+        423858.155        </b>
+      </td>
+      <td><b>2.7      </b>
+      </td>
+        </tr>
+          <tr>
+          <th>3. Soyabean</th>
+          <td></td>
+                    <td>
+
+          </td>
+          <td><b>
+            </b>
+          </td>
+          <td><b>
+            </b>
+          </td>
+                  <td>
+
+          </td>
+          <td><b>
+            </b>
+          </td>
+          <td><b>
+            </b>
+          </td>
+                  <td>
+
+          </td>
+          <td><b>
+            </b>
+          </td>
+          <td><b>
+            </b>
+          </td>
+                  <td>
+
+          </td>
+          <td><b>
+            </b>
+          </td>
+          <td><b>
+            </b>
+          </td>
+                  <td>
+
+          </td>
+          <td><b>
+            </b>
+          </td>
+          <td><b>
+            </b>
+          </td>
+                  <td>
+
+          </td>
+          <td><b>
+            </b>
+          </td>
+          <td><b>
+            </b>
+          </td>
+                  <td>
+
+          </td>
+          <td><b>
+            </b>
+          </td>
+          <td><b>
+            </b>
+          </td>
+                  <td>
+
+          </td>
+          <td><b>
+            </b>
+          </td>
+          <td><b>
+            </b>
+          </td>
+                  <td>
+
+          </td>
+          <td><b>
+            </b>
+          </td>
+          <td><b>
+            </b>
+          </td>
+                  <td>
+
+          </td>
+          <td><b>
+            </b>
+          </td>
+          <td><b>
+            </b>
+          </td>
+                  <td>
+
+          </td>
+          <td><b>
+            </b>
+          </td>
+          <td><b>
+            </b>
+          </td>
+                  <td>
+
+          </td>
+          <td><b>
+            </b>
+          </td>
+          <td><b>
+            </b>
+          </td>
+                  <td>
+
+          </td>
+          <td><b>
+            </b>
+          </td>
+          <td><b>
+            </b>
+          </td>
+                  <td>
+
+          </td>
+          <td><b>
+            </b>
+          </td>
+          <td><b>
+            </b>
+          </td>
+                  <td>
+
+          </td>
+          <td><b>
+            </b>
+          </td>
+          <td><b>
+            </b>
+          </td>
+                  <td>
+
+          </td>
+          <td><b>
+            </b>
+          </td>
+          <td><b>
+            </b>
+          </td>
+                  <td>
+
+          </td>
+          <td><b>
+            </b>
+          </td>
+          <td><b>
+            </b>
+          </td>
+                  <td>
+
+          </td>
+          <td><b>
+            </b>
+          </td>
+          <td><b>
+            </b>
+          </td>
+                  <td>
+
+          </td>
+          <td><b>
+            </b>
+          </td>
+          <td><b>
+            </b>
+          </td>
+                  <td>
+
+          </td>
+          <td><b>
+            </b>
+          </td>
+          <td><b>
+            </b>
+          </td>
+                  <td>
+
+          </td>
+          <td><b>
+            </b>
+          </td>
+          <td><b>
+            </b>
+          </td>
+                  <td>
+
+          </td>
+          <td><b>
+            </b>
+          </td>
+          <td><b>
+            </b>
+          </td>
+                  <td>
+
+          </td>
+          <td><b>
+            </b>
+          </td>
+          <td><b>
+            </b>
+          </td>
+                  <td>
+
+          </td>
+          <td><b>
+            </b>
+          </td>
+          <td><b>
+            </b>
+          </td>
+                  <td>
+
+          </td>
+          <td><b>
+            </b>
+          </td>
+          <td><b>
+            </b>
+          </td>
+                  <td>
+
+          </td>
+          <td><b>
+            </b>
+          </td>
+          <td><b>
+            </b>
+          </td>
+                </tr>
+                      <tr>
+            <td rowspan="3">1. Kolhapur</td>
+            <td>Kharif</td>
+                        <td>
+                          </td>
+            <td>
+                          </td>
+            <td>
+                          </td>
+                      <td>
+              63000            </td>
+            <td>
+              132000            </td>
+            <td>
+              2.10            </td>
+                      <td>
+              63600            </td>
+            <td>
+              151800            </td>
+            <td>
+              2.39            </td>
+                      <td>
+              62900            </td>
+            <td>
+              121900            </td>
+            <td>
+              1.94            </td>
+                      <td>
+              62200            </td>
+            <td>
+              108900            </td>
+            <td>
+              1.75            </td>
+                      <td>
+              61500            </td>
+            <td>
+              119200            </td>
+            <td>
+              1.94            </td>
+                      <td>
+              68200            </td>
+            <td>
+              133800            </td>
+            <td>
+              1.96            </td>
+                      <td>
+              74700            </td>
+            <td>
+              115900            </td>
+            <td>
+              1.55            </td>
+                      <td>
+              70100            </td>
+            <td>
+              67100            </td>
+            <td>
+              0.96            </td>
+                      <td>
+              57900            </td>
+            <td>
+              82900            </td>
+            <td>
+              1.43            </td>
+                      <td>
+              57300            </td>
+            <td>
+              126000            </td>
+            <td>
+              2.20            </td>
+                      <td>
+              58700            </td>
+            <td>
+              128300            </td>
+            <td>
+              2.19            </td>
+                      <td>
+              59100            </td>
+            <td>
+              114500            </td>
+            <td>
+              1.94            </td>
+                      <td>
+              49200            </td>
+            <td>
+              137100            </td>
+            <td>
+              2.79            </td>
+                      <td>
+              48500            </td>
+            <td>
+              123400            </td>
+            <td>
+              2.54            </td>
+                      <td>
+              49000            </td>
+            <td>
+              127500            </td>
+            <td>
+              2.60            </td>
+                      <td>
+              55400            </td>
+            <td>
+              132530            </td>
+            <td>
+              2.39            </td>
+                      <td>
+              56000            </td>
+            <td>
+              121200            </td>
+            <td>
+              2.16            </td>
+                      <td>
+              53900            </td>
+            <td>
+              102390            </td>
+            <td>
+              1.90            </td>
+                      <td>
+              52700            </td>
+            <td>
+              124300            </td>
+            <td>
+              2.36            </td>
+                      <td>
+              51300            </td>
+            <td>
+              109700            </td>
+            <td>
+              2.14            </td>
+                      <td>
+              47645            </td>
+            <td>
+              105099            </td>
+            <td>
+              2.21            </td>
+                      <td>
+              51583            </td>
+            <td>
+              102952            </td>
+            <td>
+              2.00            </td>
+                      <td>
+              45217.65            </td>
+            <td>
+              105950.03            </td>
+            <td>
+              2.34            </td>
+                      <td>
+              41711.311            </td>
+            <td>
+              93324.888            </td>
+            <td>
+              2.24            </td>
+                      <td>
+              43601            </td>
+            <td>
+              92957            </td>
+            <td>
+              2.13            </td>
+                    </tr>
+                            <tr>
+
+                <td>Summer</td>
+                                <td>
+                                  </td>
+                <td>
+                                  </td>
+                <td>
+                                  </td>
+                              <td>
+                                  </td>
+                <td>
+                                  </td>
+                <td>
+                                  </td>
+                              <td>
+                                  </td>
+                <td>
+                                  </td>
+                <td>
+                                  </td>
+                              <td>
+                                  </td>
+                <td>
+                                  </td>
+                <td>
+                                  </td>
+                              <td>
+                                  </td>
+                <td>
+                                  </td>
+                <td>
+                                  </td>
+                              <td>
+                                  </td>
+                <td>
+                                  </td>
+                <td>
+                                  </td>
+                              <td>
+                                  </td>
+                <td>
+                                  </td>
+                <td>
+                                  </td>
+                              <td>
+                                  </td>
+                <td>
+                                  </td>
+                <td>
+                                  </td>
+                              <td>
+                                  </td>
+                <td>
+                                  </td>
+                <td>
+                                  </td>
+                              <td>
+                                  </td>
+                <td>
+                                  </td>
+                <td>
+                                  </td>
+                              <td>
+                                  </td>
+                <td>
+                                  </td>
+                <td>
+                                  </td>
+                              <td>
+                                  </td>
+                <td>
+                                  </td>
+                <td>
+                                  </td>
+                              <td>
+                                  </td>
+                <td>
+                                  </td>
+                <td>
+                                  </td>
+                              <td>
+                                  </td>
+                <td>
+                                  </td>
+                <td>
+                                  </td>
+                              <td>
+                                  </td>
+                <td>
+                                  </td>
+                <td>
+                                  </td>
+                              <td>
+                                  </td>
+                <td>
+                                  </td>
+                <td>
+                                  </td>
+                              <td>
+                                  </td>
+                <td>
+                                  </td>
+                <td>
+                                  </td>
+                              <td>
+                                  </td>
+                <td>
+                                  </td>
+                <td>
+                                  </td>
+                              <td>
+                                  </td>
+                <td>
+                                  </td>
+                <td>
+                                  </td>
+                              <td>
+                                  </td>
+                <td>
+                                  </td>
+                <td>
+                                  </td>
+                              <td>
+                                  </td>
+                <td>
+                                  </td>
+                <td>
+                                  </td>
+                              <td>
+                                  </td>
+                <td>
+                                  </td>
+                <td>
+                                  </td>
+                              <td>
+                                  </td>
+                <td>
+                                  </td>
+                <td>
+                                  </td>
+                              <td>
+                                  </td>
+                <td>
+                                  </td>
+                <td>
+                                  </td>
+                              <td>
+                  1961                </td>
+                <td>
+                  3725.9                </td>
+                <td>
+                  1.90                </td>
+                              <td>
+                  414                </td>
+                <td>
+                  683.1                </td>
+                <td>
+                  1.65                </td>
+                            </tr>
+                              <tr>
+
+              <td><b>Total</b></td>
+              
+              <td><b>
+                                </b>
+              </td>
+              <td><b>
+                                </b>
+              </td>
+              <td><b>0              </b>
+              </td>
+            
+              <td><b>
+                63000                </b>
+              </td>
+              <td><b>
+                132000                </b>
+              </td>
+              <td><b>2.1              </b>
+              </td>
+            
+              <td><b>
+                63600                </b>
+              </td>
+              <td><b>
+                151800                </b>
+              </td>
+              <td><b>2.39              </b>
+              </td>
+            
+              <td><b>
+                62900                </b>
+              </td>
+              <td><b>
+                121900                </b>
+              </td>
+              <td><b>1.94              </b>
+              </td>
+            
+              <td><b>
+                62200                </b>
+              </td>
+              <td><b>
+                108900                </b>
+              </td>
+              <td><b>1.75              </b>
+              </td>
+            
+              <td><b>
+                61500                </b>
+              </td>
+              <td><b>
+                119200                </b>
+              </td>
+              <td><b>1.94              </b>
+              </td>
+            
+              <td><b>
+                68200                </b>
+              </td>
+              <td><b>
+                133800                </b>
+              </td>
+              <td><b>1.96              </b>
+              </td>
+            
+              <td><b>
+                74700                </b>
+              </td>
+              <td><b>
+                115900                </b>
+              </td>
+              <td><b>1.55              </b>
+              </td>
+            
+              <td><b>
+                70100                </b>
+              </td>
+              <td><b>
+                67100                </b>
+              </td>
+              <td><b>0.96              </b>
+              </td>
+            
+              <td><b>
+                57900                </b>
+              </td>
+              <td><b>
+                82900                </b>
+              </td>
+              <td><b>1.43              </b>
+              </td>
+            
+              <td><b>
+                57300                </b>
+              </td>
+              <td><b>
+                126000                </b>
+              </td>
+              <td><b>2.2              </b>
+              </td>
+            
+              <td><b>
+                58700                </b>
+              </td>
+              <td><b>
+                128300                </b>
+              </td>
+              <td><b>2.19              </b>
+              </td>
+            
+              <td><b>
+                59100                </b>
+              </td>
+              <td><b>
+                114500                </b>
+              </td>
+              <td><b>1.94              </b>
+              </td>
+            
+              <td><b>
+                49200                </b>
+              </td>
+              <td><b>
+                137100                </b>
+              </td>
+              <td><b>2.79              </b>
+              </td>
+            
+              <td><b>
+                48500                </b>
+              </td>
+              <td><b>
+                123400                </b>
+              </td>
+              <td><b>2.54              </b>
+              </td>
+            
+              <td><b>
+                49000                </b>
+              </td>
+              <td><b>
+                127500                </b>
+              </td>
+              <td><b>2.6              </b>
+              </td>
+            
+              <td><b>
+                55400                </b>
+              </td>
+              <td><b>
+                132530                </b>
+              </td>
+              <td><b>2.39              </b>
+              </td>
+            
+              <td><b>
+                56000                </b>
+              </td>
+              <td><b>
+                121200                </b>
+              </td>
+              <td><b>2.16              </b>
+              </td>
+            
+              <td><b>
+                53900                </b>
+              </td>
+              <td><b>
+                102390                </b>
+              </td>
+              <td><b>1.9              </b>
+              </td>
+            
+              <td><b>
+                52700                </b>
+              </td>
+              <td><b>
+                124300                </b>
+              </td>
+              <td><b>2.36              </b>
+              </td>
+            
+              <td><b>
+                51300                </b>
+              </td>
+              <td><b>
+                109700                </b>
+              </td>
+              <td><b>2.14              </b>
+              </td>
+            
+              <td><b>
+                47645                </b>
+              </td>
+              <td><b>
+                105099                </b>
+              </td>
+              <td><b>2.21              </b>
+              </td>
+            
+              <td><b>
+                51583                </b>
+              </td>
+              <td><b>
+                102952                </b>
+              </td>
+              <td><b>2              </b>
+              </td>
+            
+              <td><b>
+                45217.65                </b>
+              </td>
+              <td><b>
+                105950.03                </b>
+              </td>
+              <td><b>2.34              </b>
+              </td>
+            
+              <td><b>
+                43672.311                </b>
+              </td>
+              <td><b>
+                97050.788                </b>
+              </td>
+              <td><b>2.22              </b>
+              </td>
+            
+              <td><b>
+                44015                </b>
+              </td>
+              <td><b>
+                93640.1                </b>
+              </td>
+              <td><b>2.13              </b>
+              </td>
+                        </tr>
+                          <tr>
+            <td rowspan="3">2. Sangli</td>
+            <td>Kharif</td>
+                        <td>
+                          </td>
+            <td>
+                          </td>
+            <td>
+                          </td>
+                      <td>
+              56200            </td>
+            <td>
+              99100            </td>
+            <td>
+              1.76            </td>
+                      <td>
+              56700            </td>
+            <td>
+              128000            </td>
+            <td>
+              2.26            </td>
+                      <td>
+              58700            </td>
+            <td>
+              154900            </td>
+            <td>
+              2.64            </td>
+                      <td>
+              60100            </td>
+            <td>
+              92600            </td>
+            <td>
+              1.54            </td>
+                      <td>
+              61900            </td>
+            <td>
+              103600            </td>
+            <td>
+              1.67            </td>
+                      <td>
+              40800            </td>
+            <td>
+              80100            </td>
+            <td>
+              1.96            </td>
+                      <td>
+              82600            </td>
+            <td>
+              150100            </td>
+            <td>
+              1.82            </td>
+                      <td>
+              72400            </td>
+            <td>
+              98000            </td>
+            <td>
+              1.35            </td>
+                      <td>
+              60800            </td>
+            <td>
+              89900            </td>
+            <td>
+              1.48            </td>
+                      <td>
+              59500            </td>
+            <td>
+              127900            </td>
+            <td>
+              2.15            </td>
+                      <td>
+              55700            </td>
+            <td>
+              119900            </td>
+            <td>
+              2.15            </td>
+                      <td>
+              56000            </td>
+            <td>
+              84900            </td>
+            <td>
+              1.52            </td>
+                      <td>
+              57300            </td>
+            <td>
+              119600            </td>
+            <td>
+              2.09            </td>
+                      <td>
+              59800            </td>
+            <td>
+              99900            </td>
+            <td>
+              1.67            </td>
+                      <td>
+              63000            </td>
+            <td>
+              100600            </td>
+            <td>
+              1.60            </td>
+                      <td>
+              77100            </td>
+            <td>
+              159600            </td>
+            <td>
+              2.07            </td>
+                      <td>
+              36600            </td>
+            <td>
+              47700            </td>
+            <td>
+              1.30            </td>
+                      <td>
+              51700            </td>
+            <td>
+              79800            </td>
+            <td>
+              1.54            </td>
+                      <td>
+              57300            </td>
+            <td>
+              127000            </td>
+            <td>
+              2.22            </td>
+                      <td>
+              47300            </td>
+            <td>
+              78800            </td>
+            <td>
+              1.67            </td>
+                      <td>
+              42534            </td>
+            <td>
+              92010            </td>
+            <td>
+              2.16            </td>
+                      <td>
+              42708            </td>
+            <td>
+              36583            </td>
+            <td>
+              0.86            </td>
+                      <td>
+              41781.57            </td>
+            <td>
+              98117.81            </td>
+            <td>
+              2.35            </td>
+                      <td>
+              51917.634            </td>
+            <td>
+              87595.432            </td>
+            <td>
+              1.69            </td>
+                      <td>
+              44271            </td>
+            <td>
+              66579            </td>
+            <td>
+              1.50            </td>
+                    </tr>
+                            <tr>
+
+                <td>Summer</td>
+                                <td>
+                                  </td>
+                <td>
+                                  </td>
+                <td>
+                                  </td>
+                              <td>
+                                  </td>
+                <td>
+                                  </td>
+                <td>
+                                  </td>
+                              <td>
+                                  </td>
+                <td>
+                                  </td>
+                <td>
+                                  </td>
+                              <td>
+                                  </td>
+                <td>
+                                  </td>
+                <td>
+                                  </td>
+                              <td>
+                                  </td>
+                <td>
+                                  </td>
+                <td>
+                                  </td>
+                              <td>
+                                  </td>
+                <td>
+                                  </td>
+                <td>
+                                  </td>
+                              <td>
+                                  </td>
+                <td>
+                                  </td>
+                <td>
+                                  </td>
+                              <td>
+                                  </td>
+                <td>
+                                  </td>
+                <td>
+                                  </td>
+                              <td>
+                                  </td>
+                <td>
+                                  </td>
+                <td>
+                                  </td>
+                              <td>
+                                  </td>
+                <td>
+                                  </td>
+                <td>
+                                  </td>
+                              <td>
+                                  </td>
+                <td>
+                                  </td>
+                <td>
+                                  </td>
+                              <td>
+                                  </td>
+                <td>
+                                  </td>
+                <td>
+                                  </td>
+                              <td>
+                                  </td>
+                <td>
+                                  </td>
+                <td>
+                                  </td>
+                              <td>
+                                  </td>
+                <td>
+                                  </td>
+                <td>
+                                  </td>
+                              <td>
+                                  </td>
+                <td>
+                                  </td>
+                <td>
+                                  </td>
+                              <td>
+                                  </td>
+                <td>
+                                  </td>
+                <td>
+                                  </td>
+                              <td>
+                                  </td>
+                <td>
+                                  </td>
+                <td>
+                                  </td>
+                              <td>
+                                  </td>
+                <td>
+                                  </td>
+                <td>
+                                  </td>
+                              <td>
+                                  </td>
+                <td>
+                                  </td>
+                <td>
+                                  </td>
+                              <td>
+                                  </td>
+                <td>
+                                  </td>
+                <td>
+                                  </td>
+                              <td>
+                                  </td>
+                <td>
+                                  </td>
+                <td>
+                                  </td>
+                              <td>
+                                  </td>
+                <td>
+                                  </td>
+                <td>
+                                  </td>
+                              <td>
+                                  </td>
+                <td>
+                                  </td>
+                <td>
+                                  </td>
+                              <td>
+                                  </td>
+                <td>
+                                  </td>
+                <td>
+                                  </td>
+                              <td>
+                  1315.25                </td>
+                <td>
+                  1972.875                </td>
+                <td>
+                  1.50                </td>
+                              <td>
+                  24                </td>
+                <td>
+                  35.88                </td>
+                <td>
+                  1.50                </td>
+                            </tr>
+                              <tr>
+
+              <td><b>Total</b></td>
+              
+              <td><b>
+                                </b>
+              </td>
+              <td><b>
+                                </b>
+              </td>
+              <td><b>0              </b>
+              </td>
+            
+              <td><b>
+                56200                </b>
+              </td>
+              <td><b>
+                99100                </b>
+              </td>
+              <td><b>1.76              </b>
+              </td>
+            
+              <td><b>
+                56700                </b>
+              </td>
+              <td><b>
+                128000                </b>
+              </td>
+              <td><b>2.26              </b>
+              </td>
+            
+              <td><b>
+                58700                </b>
+              </td>
+              <td><b>
+                154900                </b>
+              </td>
+              <td><b>2.64              </b>
+              </td>
+            
+              <td><b>
+                60100                </b>
+              </td>
+              <td><b>
+                92600                </b>
+              </td>
+              <td><b>1.54              </b>
+              </td>
+            
+              <td><b>
+                61900                </b>
+              </td>
+              <td><b>
+                103600                </b>
+              </td>
+              <td><b>1.67              </b>
+              </td>
+            
+              <td><b>
+                40800                </b>
+              </td>
+              <td><b>
+                80100                </b>
+              </td>
+              <td><b>1.96              </b>
+              </td>
+            
+              <td><b>
+                82600                </b>
+              </td>
+              <td><b>
+                150100                </b>
+              </td>
+              <td><b>1.82              </b>
+              </td>
+            
+              <td><b>
+                72400                </b>
+              </td>
+              <td><b>
+                98000                </b>
+              </td>
+              <td><b>1.35              </b>
+              </td>
+            
+              <td><b>
+                60800                </b>
+              </td>
+              <td><b>
+                89900                </b>
+              </td>
+              <td><b>1.48              </b>
+              </td>
+            
+              <td><b>
+                59500                </b>
+              </td>
+              <td><b>
+                127900                </b>
+              </td>
+              <td><b>2.15              </b>
+              </td>
+            
+              <td><b>
+                55700                </b>
+              </td>
+              <td><b>
+                119900                </b>
+              </td>
+              <td><b>2.15              </b>
+              </td>
+            
+              <td><b>
+                56000                </b>
+              </td>
+              <td><b>
+                84900                </b>
+              </td>
+              <td><b>1.52              </b>
+              </td>
+            
+              <td><b>
+                57300                </b>
+              </td>
+              <td><b>
+                119600                </b>
+              </td>
+              <td><b>2.09              </b>
+              </td>
+            
+              <td><b>
+                59800                </b>
+              </td>
+              <td><b>
+                99900                </b>
+              </td>
+              <td><b>1.67              </b>
+              </td>
+            
+              <td><b>
+                63000                </b>
+              </td>
+              <td><b>
+                100600                </b>
+              </td>
+              <td><b>1.6              </b>
+              </td>
+            
+              <td><b>
+                77100                </b>
+              </td>
+              <td><b>
+                159600                </b>
+              </td>
+              <td><b>2.07              </b>
+              </td>
+            
+              <td><b>
+                36600                </b>
+              </td>
+              <td><b>
+                47700                </b>
+              </td>
+              <td><b>1.3              </b>
+              </td>
+            
+              <td><b>
+                51700                </b>
+              </td>
+              <td><b>
+                79800                </b>
+              </td>
+              <td><b>1.54              </b>
+              </td>
+            
+              <td><b>
+                57300                </b>
+              </td>
+              <td><b>
+                127000                </b>
+              </td>
+              <td><b>2.22              </b>
+              </td>
+            
+              <td><b>
+                47300                </b>
+              </td>
+              <td><b>
+                78800                </b>
+              </td>
+              <td><b>1.67              </b>
+              </td>
+            
+              <td><b>
+                42534                </b>
+              </td>
+              <td><b>
+                92010                </b>
+              </td>
+              <td><b>2.16              </b>
+              </td>
+            
+              <td><b>
+                42708                </b>
+              </td>
+              <td><b>
+                36583                </b>
+              </td>
+              <td><b>0.86              </b>
+              </td>
+            
+              <td><b>
+                41781.57                </b>
+              </td>
+              <td><b>
+                98117.81                </b>
+              </td>
+              <td><b>2.35              </b>
+              </td>
+            
+              <td><b>
+                53232.884                </b>
+              </td>
+              <td><b>
+                89568.307                </b>
+              </td>
+              <td><b>1.68              </b>
+              </td>
+            
+              <td><b>
+                44295                </b>
+              </td>
+              <td><b>
+                66614.88                </b>
+              </td>
+              <td><b>1.5              </b>
+              </td>
+                        </tr>
+                          <tr>
+            <td rowspan="3">3. Satara</td>
+            <td>Kharif</td>
+                        <td>
+                          </td>
+            <td>
+                          </td>
+            <td>
+                          </td>
+                      <td>
+              11400            </td>
+            <td>
+              17800            </td>
+            <td>
+              1.56            </td>
+                      <td>
+              13400            </td>
+            <td>
+              26000            </td>
+            <td>
+              1.94            </td>
+                      <td>
+              13600            </td>
+            <td>
+              33600            </td>
+            <td>
+              2.47            </td>
+                      <td>
+              14000            </td>
+            <td>
+              26700            </td>
+            <td>
+              1.91            </td>
+                      <td>
+              15600            </td>
+            <td>
+              30800            </td>
+            <td>
+              1.97            </td>
+                      <td>
+              15100            </td>
+            <td>
+              24900            </td>
+            <td>
+              1.65            </td>
+                      <td>
+              26400            </td>
+            <td>
+              48500            </td>
+            <td>
+              1.84            </td>
+                      <td>
+              31300            </td>
+            <td>
+              38700            </td>
+            <td>
+              1.24            </td>
+                      <td>
+              28700            </td>
+            <td>
+              31100            </td>
+            <td>
+              1.08            </td>
+                      <td>
+              27200            </td>
+            <td>
+              48000            </td>
+            <td>
+              1.76            </td>
+                      <td>
+              29200            </td>
+            <td>
+              62900            </td>
+            <td>
+              2.15            </td>
+                      <td>
+              32500            </td>
+            <td>
+              65000            </td>
+            <td>
+              2.00            </td>
+                      <td>
+              40100            </td>
+            <td>
+              65400            </td>
+            <td>
+              1.63            </td>
+                      <td>
+              46100            </td>
+            <td>
+              75000            </td>
+            <td>
+              1.63            </td>
+                      <td>
+              38800            </td>
+            <td>
+              69300            </td>
+            <td>
+              1.79            </td>
+                      <td>
+              46700            </td>
+            <td>
+              95560            </td>
+            <td>
+              2.05            </td>
+                      <td>
+              53300            </td>
+            <td>
+              90800            </td>
+            <td>
+              1.70            </td>
+                      <td>
+              62800            </td>
+            <td>
+              100900            </td>
+            <td>
+              1.61            </td>
+                      <td>
+              67200            </td>
+            <td>
+              121800            </td>
+            <td>
+              1.81            </td>
+                      <td>
+              69700            </td>
+            <td>
+              128500            </td>
+            <td>
+              1.84            </td>
+                      <td>
+              65692            </td>
+            <td>
+              112215            </td>
+            <td>
+              1.71            </td>
+                      <td>
+              70605            </td>
+            <td>
+              101747            </td>
+            <td>
+              1.44            </td>
+                      <td>
+              74250.34            </td>
+            <td>
+              167956.63            </td>
+            <td>
+              2.26            </td>
+                      <td>
+              74839            </td>
+            <td>
+              177450.753            </td>
+            <td>
+              2.37            </td>
+                      <td>
+              85795            </td>
+            <td>
+              184186            </td>
+            <td>
+              2.15            </td>
+                    </tr>
+                            <tr>
+
+                <td>Summer</td>
+                                <td>
+                                  </td>
+                <td>
+                                  </td>
+                <td>
+                                  </td>
+                              <td>
+                                  </td>
+                <td>
+                                  </td>
+                <td>
+                                  </td>
+                              <td>
+                                  </td>
+                <td>
+                                  </td>
+                <td>
+                                  </td>
+                              <td>
+                                  </td>
+                <td>
+                                  </td>
+                <td>
+                                  </td>
+                              <td>
+                                  </td>
+                <td>
+                                  </td>
+                <td>
+                                  </td>
+                              <td>
+                                  </td>
+                <td>
+                                  </td>
+                <td>
+                                  </td>
+                              <td>
+                                  </td>
+                <td>
+                                  </td>
+                <td>
+                                  </td>
+                              <td>
+                                  </td>
+                <td>
+                                  </td>
+                <td>
+                                  </td>
+                              <td>
+                                  </td>
+                <td>
+                                  </td>
+                <td>
+                                  </td>
+                              <td>
+                                  </td>
+                <td>
+                                  </td>
+                <td>
+                                  </td>
+                              <td>
+                                  </td>
+                <td>
+                                  </td>
+                <td>
+                                  </td>
+                              <td>
+                                  </td>
+                <td>
+                                  </td>
+                <td>
+                                  </td>
+                              <td>
+                                  </td>
+                <td>
+                                  </td>
+                <td>
+                                  </td>
+                              <td>
+                                  </td>
+                <td>
+                                  </td>
+                <td>
+                                  </td>
+                              <td>
+                                  </td>
+                <td>
+                                  </td>
+                <td>
+                                  </td>
+                              <td>
+                                  </td>
+                <td>
+                                  </td>
+                <td>
+                                  </td>
+                              <td>
+                                  </td>
+                <td>
+                                  </td>
+                <td>
+                                  </td>
+                              <td>
+                                  </td>
+                <td>
+                                  </td>
+                <td>
+                                  </td>
+                              <td>
+                                  </td>
+                <td>
+                                  </td>
+                <td>
+                                  </td>
+                              <td>
+                                  </td>
+                <td>
+                                  </td>
+                <td>
+                                  </td>
+                              <td>
+                                  </td>
+                <td>
+                                  </td>
+                <td>
+                                  </td>
+                              <td>
+                                  </td>
+                <td>
+                                  </td>
+                <td>
+                                  </td>
+                              <td>
+                                  </td>
+                <td>
+                                  </td>
+                <td>
+                                  </td>
+                              <td>
+                                  </td>
+                <td>
+                                  </td>
+                <td>
+                                  </td>
+                              <td>
+                  1637                </td>
+                <td>
+                  2864.75                </td>
+                <td>
+                  1.75                </td>
+                              <td>
+                  80                </td>
+                <td>
+                  117.6                </td>
+                <td>
+                  1.47                </td>
+                            </tr>
+                              <tr>
+
+              <td><b>Total</b></td>
+              
+              <td><b>
+                                </b>
+              </td>
+              <td><b>
+                                </b>
+              </td>
+              <td><b>0              </b>
+              </td>
+            
+              <td><b>
+                11400                </b>
+              </td>
+              <td><b>
+                17800                </b>
+              </td>
+              <td><b>1.56              </b>
+              </td>
+            
+              <td><b>
+                13400                </b>
+              </td>
+              <td><b>
+                26000                </b>
+              </td>
+              <td><b>1.94              </b>
+              </td>
+            
+              <td><b>
+                13600                </b>
+              </td>
+              <td><b>
+                33600                </b>
+              </td>
+              <td><b>2.47              </b>
+              </td>
+            
+              <td><b>
+                14000                </b>
+              </td>
+              <td><b>
+                26700                </b>
+              </td>
+              <td><b>1.91              </b>
+              </td>
+            
+              <td><b>
+                15600                </b>
+              </td>
+              <td><b>
+                30800                </b>
+              </td>
+              <td><b>1.97              </b>
+              </td>
+            
+              <td><b>
+                15100                </b>
+              </td>
+              <td><b>
+                24900                </b>
+              </td>
+              <td><b>1.65              </b>
+              </td>
+            
+              <td><b>
+                26400                </b>
+              </td>
+              <td><b>
+                48500                </b>
+              </td>
+              <td><b>1.84              </b>
+              </td>
+            
+              <td><b>
+                31300                </b>
+              </td>
+              <td><b>
+                38700                </b>
+              </td>
+              <td><b>1.24              </b>
+              </td>
+            
+              <td><b>
+                28700                </b>
+              </td>
+              <td><b>
+                31100                </b>
+              </td>
+              <td><b>1.08              </b>
+              </td>
+            
+              <td><b>
+                27200                </b>
+              </td>
+              <td><b>
+                48000                </b>
+              </td>
+              <td><b>1.76              </b>
+              </td>
+            
+              <td><b>
+                29200                </b>
+              </td>
+              <td><b>
+                62900                </b>
+              </td>
+              <td><b>2.15              </b>
+              </td>
+            
+              <td><b>
+                32500                </b>
+              </td>
+              <td><b>
+                65000                </b>
+              </td>
+              <td><b>2              </b>
+              </td>
+            
+              <td><b>
+                40100                </b>
+              </td>
+              <td><b>
+                65400                </b>
+              </td>
+              <td><b>1.63              </b>
+              </td>
+            
+              <td><b>
+                46100                </b>
+              </td>
+              <td><b>
+                75000                </b>
+              </td>
+              <td><b>1.63              </b>
+              </td>
+            
+              <td><b>
+                38800                </b>
+              </td>
+              <td><b>
+                69300                </b>
+              </td>
+              <td><b>1.79              </b>
+              </td>
+            
+              <td><b>
+                46700                </b>
+              </td>
+              <td><b>
+                95560                </b>
+              </td>
+              <td><b>2.05              </b>
+              </td>
+            
+              <td><b>
+                53300                </b>
+              </td>
+              <td><b>
+                90800                </b>
+              </td>
+              <td><b>1.7              </b>
+              </td>
+            
+              <td><b>
+                62800                </b>
+              </td>
+              <td><b>
+                100900                </b>
+              </td>
+              <td><b>1.61              </b>
+              </td>
+            
+              <td><b>
+                67200                </b>
+              </td>
+              <td><b>
+                121800                </b>
+              </td>
+              <td><b>1.81              </b>
+              </td>
+            
+              <td><b>
+                69700                </b>
+              </td>
+              <td><b>
+                128500                </b>
+              </td>
+              <td><b>1.84              </b>
+              </td>
+            
+              <td><b>
+                65692                </b>
+              </td>
+              <td><b>
+                112215                </b>
+              </td>
+              <td><b>1.71              </b>
+              </td>
+            
+              <td><b>
+                70605                </b>
+              </td>
+              <td><b>
+                101747                </b>
+              </td>
+              <td><b>1.44              </b>
+              </td>
+            
+              <td><b>
+                74250.34                </b>
+              </td>
+              <td><b>
+                167956.63                </b>
+              </td>
+              <td><b>2.26              </b>
+              </td>
+            
+              <td><b>
+                76476                </b>
+              </td>
+              <td><b>
+                180315.503                </b>
+              </td>
+              <td><b>2.36              </b>
+              </td>
+            
+              <td><b>
+                85875                </b>
+              </td>
+              <td><b>
+                184303.6                </b>
+              </td>
+              <td><b>2.15              </b>
+              </td>
+                        </tr>
+                    <tr>
+
+      <td><b>Total (Soyabean)</b></td>
+      <td>&nbsp;</td>
+      
+      <td><b>
+                </b>
+      </td>
+      <td><b>
+                </b>
+      </td>
+      <td><b>0      </b>
+      </td>
+    
+      <td><b>
+        130600        </b>
+      </td>
+      <td><b>
+        248900        </b>
+      </td>
+      <td><b>1.91      </b>
+      </td>
+    
+      <td><b>
+        133700        </b>
+      </td>
+      <td><b>
+        305800        </b>
+      </td>
+      <td><b>2.29      </b>
+      </td>
+    
+      <td><b>
+        135200        </b>
+      </td>
+      <td><b>
+        310400        </b>
+      </td>
+      <td><b>2.3      </b>
+      </td>
+    
+      <td><b>
+        136300        </b>
+      </td>
+      <td><b>
+        228200        </b>
+      </td>
+      <td><b>1.67      </b>
+      </td>
+    
+      <td><b>
+        139000        </b>
+      </td>
+      <td><b>
+        253600        </b>
+      </td>
+      <td><b>1.82      </b>
+      </td>
+    
+      <td><b>
+        124100        </b>
+      </td>
+      <td><b>
+        238800        </b>
+      </td>
+      <td><b>1.92      </b>
+      </td>
+    
+      <td><b>
+        183700        </b>
+      </td>
+      <td><b>
+        314500        </b>
+      </td>
+      <td><b>1.71      </b>
+      </td>
+    
+      <td><b>
+        173800        </b>
+      </td>
+      <td><b>
+        203800        </b>
+      </td>
+      <td><b>1.17      </b>
+      </td>
+    
+      <td><b>
+        147400        </b>
+      </td>
+      <td><b>
+        203900        </b>
+      </td>
+      <td><b>1.38      </b>
+      </td>
+    
+      <td><b>
+        144000        </b>
+      </td>
+      <td><b>
+        301900        </b>
+      </td>
+      <td><b>2.1      </b>
+      </td>
+    
+      <td><b>
+        143600        </b>
+      </td>
+      <td><b>
+        311100        </b>
+      </td>
+      <td><b>2.17      </b>
+      </td>
+    
+      <td><b>
+        147600        </b>
+      </td>
+      <td><b>
+        264400        </b>
+      </td>
+      <td><b>1.79      </b>
+      </td>
+    
+      <td><b>
+        146600        </b>
+      </td>
+      <td><b>
+        322100        </b>
+      </td>
+      <td><b>2.2      </b>
+      </td>
+    
+      <td><b>
+        154400        </b>
+      </td>
+      <td><b>
+        298300        </b>
+      </td>
+      <td><b>1.93      </b>
+      </td>
+    
+      <td><b>
+        150800        </b>
+      </td>
+      <td><b>
+        297400        </b>
+      </td>
+      <td><b>1.97      </b>
+      </td>
+    
+      <td><b>
+        179200        </b>
+      </td>
+      <td><b>
+        387690        </b>
+      </td>
+      <td><b>2.16      </b>
+      </td>
+    
+      <td><b>
+        145900        </b>
+      </td>
+      <td><b>
+        259700        </b>
+      </td>
+      <td><b>1.78      </b>
+      </td>
+    
+      <td><b>
+        168400        </b>
+      </td>
+      <td><b>
+        283090        </b>
+      </td>
+      <td><b>1.68      </b>
+      </td>
+    
+      <td><b>
+        177200        </b>
+      </td>
+      <td><b>
+        373100        </b>
+      </td>
+      <td><b>2.11      </b>
+      </td>
+    
+      <td><b>
+        168300        </b>
+      </td>
+      <td><b>
+        317000        </b>
+      </td>
+      <td><b>1.88      </b>
+      </td>
+    
+      <td><b>
+        155871        </b>
+      </td>
+      <td><b>
+        309324        </b>
+      </td>
+      <td><b>1.98      </b>
+      </td>
+    
+      <td><b>
+        164896        </b>
+      </td>
+      <td><b>
+        241282        </b>
+      </td>
+      <td><b>1.46      </b>
+      </td>
+    
+      <td><b>
+        161249.56        </b>
+      </td>
+      <td><b>
+        372024.47        </b>
+      </td>
+      <td><b>2.31      </b>
+      </td>
+    
+      <td><b>
+        173381.195        </b>
+      </td>
+      <td><b>
+        366934.598        </b>
+      </td>
+      <td><b>2.12      </b>
+      </td>
+    
+      <td><b>
+        174185        </b>
+      </td>
+      <td><b>
+        344558.58        </b>
+      </td>
+      <td><b>1.98      </b>
+      </td>
+        </tr>
+
+
+        </tbody>
+      </table>
